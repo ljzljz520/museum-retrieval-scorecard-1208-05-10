@@ -1,0 +1,9 @@
+{
+  "institutions": [
+    { "code": "GUG", "name": "故宫博物院" },
+    { "code": "SHG", "name": "上海博物馆" },
+    { "code": "NJB", "name": "南京博物院" },
+    { "code": "SXB", "name": "陕西历史博物馆" },
+    { "code": "HNB", "name": "湖南博物院" }
+  ]
+}

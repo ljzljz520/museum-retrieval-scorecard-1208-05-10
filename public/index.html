@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五馆检索评测看板</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>五馆检索服务评测看板</h1>
+  <div id="exam-meta" class="muted"></div>
+  <div class="toolbar">
+    <label>分馆筛选
+      <select id="inst-filter"><option value="">全部五馆</option></select>
+    </label>
+    <button id="btn-import">导入固定试卷</button>
+    <button id="btn-eval">运行评测（混批实跑）</button>
+    <button id="btn-resubmit">重演补交场景</button>
+    <button id="btn-reset">重置</button>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button data-tab="board" class="active">看板</button>
+  <button data-tab="single">逐条独查</button>
+  <button data-tab="batch">混批评测</button>
+  <button data-tab="reports">成绩单</button>
+  <button data-tab="log">提交日志</button>
+</nav>
+
+<main>
+  <section id="tab-board" class="tab active">
+    <div id="cards" class="cards"></div>
+    <div class="board-flex">
+      <div>
+        <h2>分层图（总卷 → 馆 → 题）</h2>
+        <div id="sunburst"></div>
+        <div class="legend">
+          <span class="sw hit"></span>答对 <span class="sw nomatch"></span>无匹配
+          <span class="sw missing"></span>缺答（含空答，占分母）
+        </div>
+      </div>
+      <div>
+        <h2>判定矩阵</h2>
+        <div id="matrix"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-single" class="tab">
+    <h2>逐条独查（当次实跑推断）</h2>
+    <div class="toolbar">
+      <label>馆 <select id="single-inst"></select></label>
+      <label>题目 <select id="single-qid"></select></label>
+      <input id="single-text" placeholder="或输入自由文本查询" size="40">
+      <button id="btn-single">独查</button>
+    </div>
+    <div id="single-result"></div>
+  </section>
+
+  <section id="tab-batch" class="tab">
+    <h2>混批评测与一致性校验</h2>
+    <p class="muted">同一题号、分属不同馆的查询打乱后塞进同一批；逐问比对混批与独查的候选藏号与得分，容差 0.0003。</p>
+    <div class="toolbar">
+      <label>打乱种子 <input id="batch-seed" value="20261209" size="10"></label>
+      <button id="btn-batch">生成混批并校验</button>
+    </div>
+    <div id="batch-result"></div>
+  </section>
+
+  <section id="tab-reports" class="tab">
+    <h2>成绩单</h2>
+    <div class="toolbar">
+      <button id="btn-issue">按当前答题版本签发成绩单</button>
+    </div>
+    <div id="report-list"></div>
+    <div id="report-view"></div>
+  </section>
+
+  <section id="tab-log" class="tab">
+    <h2>提交日志（含乱序/过期回传判定）</h2>
+    <div id="log-view"></div>
+  </section>
+</main>
+
+<aside id="drawer" class="hidden">
+  <button id="drawer-close">×</button>
+  <div id="drawer-body"></div>
+</aside>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
