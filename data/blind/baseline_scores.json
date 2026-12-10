@@ -1,0 +1,329 @@
+{
+  "modelVersion": "blind-model-v1",
+  "seed": 20261210,
+  "generatedAt": "2026-12-10T04:20:53.683Z",
+  "recordCount": 120000,
+  "path": "serial-scan-baseline",
+  "scores": [
+    {
+      "themeId": "TH-GUG-DOUCAI",
+      "inst": "GUG",
+      "name": "斗彩鸡趣",
+      "score": 0.664608,
+      "rank": 1,
+      "features": {
+        "n": 7714,
+        "volumeNorm": 0.99595,
+        "confusionRate": 0.289474,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.62852,
+        "freshness": 0.536816
+      }
+    },
+    {
+      "themeId": "TH-SHG-DING",
+      "inst": "SHG",
+      "name": "西周铭文重鼎",
+      "score": 0.661179,
+      "rank": 2,
+      "features": {
+        "n": 7429,
+        "volumeNorm": 0.991762,
+        "confusionRate": 0.281734,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.629614,
+        "freshness": 0.540315
+      }
+    },
+    {
+      "themeId": "TH-GUG-CELADON",
+      "inst": "GUG",
+      "name": "天青釉色",
+      "score": 0.658343,
+      "rank": 3,
+      "features": {
+        "n": 7143,
+        "volumeNorm": 0.987394,
+        "confusionRate": 0.277754,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.630799,
+        "freshness": 0.538989
+      }
+    },
+    {
+      "themeId": "TH-SXB-CAMEL",
+      "inst": "SXB",
+      "name": "驼铃乐舞",
+      "score": 0.657981,
+      "rank": 4,
+      "features": {
+        "n": 8000,
+        "volumeNorm": 1,
+        "confusionRate": 0.282375,
+        "retrievalAgreement": 0.944525,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.594215,
+        "freshness": 0.54425
+      }
+    },
+    {
+      "themeId": "TH-GUG-PAINTING",
+      "inst": "GUG",
+      "name": "洛水神仙",
+      "score": 0.656963,
+      "rank": 5,
+      "features": {
+        "n": 6286,
+        "volumeNorm": 0.973175,
+        "confusionRate": 0.28985,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.634998,
+        "freshness": 0.537385
+      }
+    },
+    {
+      "themeId": "TH-HNB-BOHA",
+      "inst": "HNB",
+      "name": "帛画三界",
+      "score": 0.65619,
+      "rank": 6,
+      "features": {
+        "n": 6857,
+        "volumeNorm": 0.982848,
+        "confusionRate": 0.275485,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.632084,
+        "freshness": 0.539886
+      }
+    },
+    {
+      "themeId": "TH-NJB-JIAN",
+      "inst": "NJB",
+      "name": "兔毫茶盏",
+      "score": 0.656132,
+      "rank": 7,
+      "features": {
+        "n": 6857,
+        "volumeNorm": 0.982848,
+        "confusionRate": 0.271985,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.632084,
+        "freshness": 0.549803
+      }
+    },
+    {
+      "themeId": "TH-NJB-RAP",
+      "inst": "NJB",
+      "name": "东汉说唱",
+      "score": 0.655651,
+      "rank": 8,
+      "features": {
+        "n": 6571,
+        "volumeNorm": 0.978108,
+        "confusionRate": 0.279866,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.63348,
+        "freshness": 0.537513
+      }
+    },
+    {
+      "themeId": "TH-SHG-GEYAO",
+      "inst": "SHG",
+      "name": "金丝铁线",
+      "score": 0.654315,
+      "rank": 9,
+      "features": {
+        "n": 6000,
+        "volumeNorm": 0.967995,
+        "confusionRate": 0.282333,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.636667,
+        "freshness": 0.550833
+      }
+    },
+    {
+      "themeId": "TH-SXB-YAOZHOU",
+      "inst": "SXB",
+      "name": "倒流巧壶",
+      "score": 0.653515,
+      "rank": 10,
+      "features": {
+        "n": 6000,
+        "volumeNorm": 0.967995,
+        "confusionRate": 0.2855,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.636667,
+        "freshness": 0.533333
+      }
+    },
+    {
+      "themeId": "TH-SHG-POTTERY",
+      "inst": "SHG",
+      "name": "盛唐仕女",
+      "score": 0.651577,
+      "rank": 11,
+      "features": {
+        "n": 5714,
+        "volumeNorm": 0.962561,
+        "confusionRate": 0.279664,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.638502,
+        "freshness": 0.549527
+      }
+    },
+    {
+      "themeId": "TH-SXB-JIA",
+      "inst": "SXB",
+      "name": "兽面铜斝",
+      "score": 0.650877,
+      "rank": 12,
+      "features": {
+        "n": 5714,
+        "volumeNorm": 0.962561,
+        "confusionRate": 0.280714,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.638502,
+        "freshness": 0.539377
+      }
+    },
+    {
+      "themeId": "TH-HNB-ZUN",
+      "inst": "HNB",
+      "name": "豕形铜尊",
+      "score": 0.650639,
+      "rank": 13,
+      "features": {
+        "n": 5429,
+        "volumeNorm": 0.95687,
+        "confusionRate": 0.285688,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.640523,
+        "freshness": 0.540799
+      }
+    },
+    {
+      "themeId": "TH-SHG-FIGURE",
+      "inst": "SHG",
+      "name": "竹林高士",
+      "score": 0.64946,
+      "rank": 14,
+      "features": {
+        "n": 5429,
+        "volumeNorm": 0.95687,
+        "confusionRate": 0.280162,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.640523,
+        "freshness": 0.545589
+      }
+    },
+    {
+      "themeId": "TH-GUG-JADE",
+      "inst": "GUG",
+      "name": "汉玉舞人",
+      "score": 0.647433,
+      "rank": 15,
+      "features": {
+        "n": 5143,
+        "volumeNorm": 0.950849,
+        "confusionRate": 0.278826,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.642777,
+        "freshness": 0.548901
+      }
+    },
+    {
+      "themeId": "TH-NJB-XUWEI",
+      "inst": "NJB",
+      "name": "泼墨杂花",
+      "score": 0.647063,
+      "rank": 16,
+      "features": {
+        "n": 5143,
+        "volumeNorm": 0.950849,
+        "confusionRate": 0.279409,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.642777,
+        "freshness": 0.543457
+      }
+    },
+    {
+      "themeId": "TH-NJB-NAO",
+      "inst": "NJB",
+      "name": "南方铜铙",
+      "score": 0.645745,
+      "rank": 17,
+      "features": {
+        "n": 4857,
+        "volumeNorm": 0.944484,
+        "confusionRate": 0.281449,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.645295,
+        "freshness": 0.544575
+      }
+    },
+    {
+      "themeId": "TH-SXB-MURAL",
+      "inst": "SXB",
+      "name": "墓室出行图",
+      "score": 0.64261,
+      "rank": 18,
+      "features": {
+        "n": 4571,
+        "volumeNorm": 0.937733,
+        "confusionRate": 0.276088,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.64813,
+        "freshness": 0.550645
+      }
+    },
+    {
+      "themeId": "TH-HNB-EMBROIDERY",
+      "inst": "HNB",
+      "name": "鬅毛狮虎",
+      "score": 0.636649,
+      "rank": 19,
+      "features": {
+        "n": 4857,
+        "volumeNorm": 0.944484,
+        "confusionRate": 0.271979,
+        "retrievalAgreement": 0.95594,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.618859,
+        "freshness": 0.534898
+      }
+    },
+    {
+      "themeId": "TH-HNB-HENGZHOU",
+      "inst": "HNB",
+      "name": "衡州青刻花",
+      "score": 0.636606,
+      "rank": 20,
+      "features": {
+        "n": 4286,
+        "volumeNorm": 0.930571,
+        "confusionRate": 0.268549,
+        "retrievalAgreement": 1,
+        "confusionPairKinds": 11,
+        "similarityDensity": 0.65133,
+        "freshness": 0.535464
+      }
+    }
+  ]
+}

@@ -1,0 +1,2288 @@
+{
+  "modelVersion": "blind-model-v1",
+  "generatedAt": "2026-12-10T04:20:53.683Z",
+  "count": 120,
+  "note": "素材库：旧题草稿与本轮答案混杂；封签样本由 sealed_banned.json 权威剔除。",
+  "materials": [
+    {
+      "mid": "BLM-0001",
+      "inst": "GUG",
+      "docId": "GUG-0001",
+      "themeId": "TH-CLOSED-RESTORE",
+      "answer": "戍嗣子鼎",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《戍嗣子鼎》是一件商青铜器：商代晚期青铜食器，腹壁饰兽面纹与云雷纹地，立耳柱足，器内铸有铭文，是商代青铜礼制的代…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0001.svg",
+        "alt": "旧题配图：戍嗣子鼎",
+        "caption": "戍嗣子鼎"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是戍嗣子鼎，商代晚期青铜食器，腹壁饰兽面纹与云雷纹地，立耳柱足，器内铸有铭文，是商代青铜礼制的代表重器。"
+    },
+    {
+      "mid": "BLM-0002",
+      "inst": "GUG",
+      "docId": "GUG-0001",
+      "themeId": "TH-CLOSED-RESTORE",
+      "answer": "戍嗣子鼎",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0001 戍嗣子鼎（商·青铜器），标准应答描述：商代晚期青铜食器，腹壁饰兽面纹与云雷纹地，立耳柱足，器内铸有铭文，是商代青铜礼制的代表重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0002.svg",
+        "alt": "本轮答案配图：戍嗣子鼎",
+        "caption": "GUG-0001 戍嗣子鼎"
+      },
+      "narrationScript": "本轮答案语音：本题答案为戍嗣子鼎，藏号GUG-0001。商代晚期青铜食器，腹壁饰兽面纹与云雷纹地，立耳柱足，器内铸有铭文，是商代青铜礼制的代表重器。"
+    },
+    {
+      "mid": "BLM-0003",
+      "inst": "GUG",
+      "docId": "GUG-0002",
+      "themeId": null,
+      "answer": "颂壶",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《颂壶》是一件西周青铜器：西周青铜盛酒器，长颈垂腹，盖器同铭，铸有长篇册命铭文，记录周王册命颂的典礼，是研究西…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0003.svg",
+        "alt": "旧题配图：颂壶",
+        "caption": "颂壶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是颂壶，西周青铜盛酒器，长颈垂腹，盖器同铭，铸有长篇册命铭文，记录周王册命颂的典礼，是研究西周册命制度的青铜重器。"
+    },
+    {
+      "mid": "BLM-0004",
+      "inst": "GUG",
+      "docId": "GUG-0002",
+      "themeId": null,
+      "answer": "颂壶",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0002 颂壶（西周·青铜器），标准应答描述：西周青铜盛酒器，长颈垂腹，盖器同铭，铸有长篇册命铭文，记录周王册命颂的典礼，是研究西周册命制度的青铜重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0004.svg",
+        "alt": "本轮答案配图：颂壶",
+        "caption": "GUG-0002 颂壶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为颂壶，藏号GUG-0002。西周青铜盛酒器，长颈垂腹，盖器同铭，铸有长篇册命铭文，记录周王册命颂的典礼，是研究西周册命制度的青铜重器。"
+    },
+    {
+      "mid": "BLM-0005",
+      "inst": "GUG",
+      "docId": "GUG-0003",
+      "themeId": "TH-GUG-CELADON",
+      "answer": "汝窑天青釉盘",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《汝窑天青釉盘》是一件宋瓷器：宋代汝窑青瓷，天青釉色温润如玉，釉面开细碎片纹，裹足支烧，为宋代五大名窑之首的宫廷用…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0005.svg",
+        "alt": "旧题配图：汝窑天青釉盘",
+        "caption": "汝窑天青釉盘"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是汝窑天青釉盘，宋代汝窑青瓷，天青釉色温润如玉，釉面开细碎片纹，裹足支烧，为宋代五大名窑之首的宫廷用瓷。"
+    },
+    {
+      "mid": "BLM-0006",
+      "inst": "GUG",
+      "docId": "GUG-0003",
+      "themeId": "TH-GUG-CELADON",
+      "answer": "汝窑天青釉盘",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0003 汝窑天青釉盘（宋·瓷器），标准应答描述：宋代汝窑青瓷，天青釉色温润如玉，釉面开细碎片纹，裹足支烧，为宋代五大名窑之首的宫廷用瓷。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0006.svg",
+        "alt": "本轮答案配图：汝窑天青釉盘",
+        "caption": "GUG-0003 汝窑天青釉盘"
+      },
+      "narrationScript": "本轮答案语音：本题答案为汝窑天青釉盘，藏号GUG-0003。宋代汝窑青瓷，天青釉色温润如玉，釉面开细碎片纹，裹足支烧，为宋代五大名窑之首的宫廷用瓷。"
+    },
+    {
+      "mid": "BLM-0007",
+      "inst": "GUG",
+      "docId": "GUG-0004",
+      "themeId": "TH-GUG-DOUCAI",
+      "answer": "成化斗彩鸡缸杯",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《成化斗彩鸡缸杯》是一件明瓷器：明代成化御窑斗彩小杯，外壁绘子母鸡群戏，母鸡率雏鸡啄食，旁衬牡丹湖石与草花，花叶扶疏…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0007.svg",
+        "alt": "旧题配图：成化斗彩鸡缸杯",
+        "caption": "成化斗彩鸡缸杯"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是成化斗彩鸡缸杯，明代成化御窑斗彩小杯，外壁绘子母鸡群戏，母鸡率雏鸡啄食，旁衬牡丹湖石与草花，花叶扶疏，草虫点染，花鸟意趣盎然，青花勾线填彩，为成化御窑瓷器名品。"
+    },
+    {
+      "mid": "BLM-0008",
+      "inst": "GUG",
+      "docId": "GUG-0004",
+      "themeId": "TH-GUG-DOUCAI",
+      "answer": "成化斗彩鸡缸杯",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0004 成化斗彩鸡缸杯（明·瓷器），标准应答描述：明代成化御窑斗彩小杯，外壁绘子母鸡群戏，母鸡率雏鸡啄食，旁衬牡丹湖石与草花，花叶扶疏，草虫点染，花鸟意趣盎然，青花勾线填彩，为成化御窑瓷器名品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0008.svg",
+        "alt": "本轮答案配图：成化斗彩鸡缸杯",
+        "caption": "GUG-0004 成化斗彩鸡缸杯"
+      },
+      "narrationScript": "本轮答案语音：本题答案为成化斗彩鸡缸杯，藏号GUG-0004。明代成化御窑斗彩小杯，外壁绘子母鸡群戏，母鸡率雏鸡啄食，旁衬牡丹湖石与草花，花叶扶疏，草虫点染，花鸟意趣盎然，青花勾线填彩，为成化御窑瓷器名品。"
+    },
+    {
+      "mid": "BLM-0009",
+      "inst": "GUG",
+      "docId": "GUG-0005",
+      "themeId": null,
+      "answer": "乾隆珐琅彩雉鸡牡丹纹瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《乾隆珐琅彩雉鸡牡丹纹瓶》是一件清瓷器：清代乾隆御制珐琅彩瓷瓶，宫廷造办处奉旨烧造，绘雉鸡栖于牡丹花石间，诗书画印一体，是皇…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0009.svg",
+        "alt": "旧题配图：乾隆珐琅彩雉鸡牡丹纹瓶",
+        "caption": "乾隆珐琅彩雉鸡牡丹纹瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是乾隆珐琅彩雉鸡牡丹纹瓶，清代乾隆御制珐琅彩瓷瓶，宫廷造办处奉旨烧造，绘雉鸡栖于牡丹花石间，诗书画印一体，是皇家御制彩瓷的巅峰之作。"
+    },
+    {
+      "mid": "BLM-0010",
+      "inst": "GUG",
+      "docId": "GUG-0005",
+      "themeId": null,
+      "answer": "乾隆珐琅彩雉鸡牡丹纹瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0005 乾隆珐琅彩雉鸡牡丹纹瓶（清·瓷器），标准应答描述：清代乾隆御制珐琅彩瓷瓶，宫廷造办处奉旨烧造，绘雉鸡栖于牡丹花石间，诗书画印一体，是皇家御制彩瓷的巅峰之作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0010.svg",
+        "alt": "本轮答案配图：乾隆珐琅彩雉鸡牡丹纹瓶",
+        "caption": "GUG-0005 乾隆珐琅彩雉鸡牡丹纹瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为乾隆珐琅彩雉鸡牡丹纹瓶，藏号GUG-0005。清代乾隆御制珐琅彩瓷瓶，宫廷造办处奉旨烧造，绘雉鸡栖于牡丹花石间，诗书画印一体，是皇家御制彩瓷的巅峰之作。"
+    },
+    {
+      "mid": "BLM-0011",
+      "inst": "GUG",
+      "docId": "GUG-0006",
+      "themeId": "TH-GUG-PAINTING",
+      "answer": "顾恺之洛神赋图卷（宋摹）",
+      "dynasty": "东晋",
+      "category": "绘画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《顾恺之洛神赋图卷（宋摹）》是一件东晋绘画：传为东晋顾恺之绘洛神赋图卷的宋代摹本，绢本设色，画曹植与洛水女神相遇的人物故事，山水…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0011.svg",
+        "alt": "旧题配图：顾恺之洛神赋图卷（宋摹）",
+        "caption": "顾恺之洛神赋图卷（宋摹）"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是顾恺之洛神赋图卷（宋摹），传为东晋顾恺之绘洛神赋图卷的宋代摹本，绢本设色，画曹植与洛水女神相遇的人物故事，山水衬景，是传世卷轴绘画名迹。"
+    },
+    {
+      "mid": "BLM-0012",
+      "inst": "GUG",
+      "docId": "GUG-0006",
+      "themeId": "TH-GUG-PAINTING",
+      "answer": "顾恺之洛神赋图卷（宋摹）",
+      "dynasty": "东晋",
+      "category": "绘画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0006 顾恺之洛神赋图卷（宋摹）（东晋·绘画），标准应答描述：传为东晋顾恺之绘洛神赋图卷的宋代摹本，绢本设色，画曹植与洛水女神相遇的人物故事，山水衬景，是传世卷轴绘画名迹。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0012.svg",
+        "alt": "本轮答案配图：顾恺之洛神赋图卷（宋摹）",
+        "caption": "GUG-0006 顾恺之洛神赋图卷（宋摹）"
+      },
+      "narrationScript": "本轮答案语音：本题答案为顾恺之洛神赋图卷（宋摹），藏号GUG-0006。传为东晋顾恺之绘洛神赋图卷的宋代摹本，绢本设色，画曹植与洛水女神相遇的人物故事，山水衬景，是传世卷轴绘画名迹。"
+    },
+    {
+      "mid": "BLM-0013",
+      "inst": "GUG",
+      "docId": "GUG-0007",
+      "themeId": null,
+      "answer": "王献之中秋帖卷（宋摹）",
+      "dynasty": "晋",
+      "category": "书法",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《王献之中秋帖卷（宋摹）》是一件晋书法：传晋王献之行草中秋帖的宋代摹本，纸本墨迹，草书连绵，笔势奔放，清高宗列为三希堂法帖之…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0013.svg",
+        "alt": "旧题配图：王献之中秋帖卷（宋摹）",
+        "caption": "王献之中秋帖卷（宋摹）"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是王献之中秋帖卷（宋摹），传晋王献之行草中秋帖的宋代摹本，纸本墨迹，草书连绵，笔势奔放，清高宗列为三希堂法帖之一，是书法摹刻墨迹名品。"
+    },
+    {
+      "mid": "BLM-0014",
+      "inst": "GUG",
+      "docId": "GUG-0007",
+      "themeId": null,
+      "answer": "王献之中秋帖卷（宋摹）",
+      "dynasty": "晋",
+      "category": "书法",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0007 王献之中秋帖卷（宋摹）（晋·书法），标准应答描述：传晋王献之行草中秋帖的宋代摹本，纸本墨迹，草书连绵，笔势奔放，清高宗列为三希堂法帖之一，是书法摹刻墨迹名品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0014.svg",
+        "alt": "本轮答案配图：王献之中秋帖卷（宋摹）",
+        "caption": "GUG-0007 王献之中秋帖卷（宋摹）"
+      },
+      "narrationScript": "本轮答案语音：本题答案为王献之中秋帖卷（宋摹），藏号GUG-0007。传晋王献之行草中秋帖的宋代摹本，纸本墨迹，草书连绵，笔势奔放，清高宗列为三希堂法帖之一，是书法摹刻墨迹名品。"
+    },
+    {
+      "mid": "BLM-0015",
+      "inst": "GUG",
+      "docId": "GUG-0008",
+      "themeId": "TH-GUG-JADE",
+      "answer": "玉舞人佩",
+      "dynasty": "西汉",
+      "category": "玉器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《玉舞人佩》是一件西汉玉器：西汉玉佩饰，白玉圆雕舞人，长袖折腰，舞姿翩跹，汉代玉工以阴线刻表现衣纹，是汉代佩玉的…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0015.svg",
+        "alt": "旧题配图：玉舞人佩",
+        "caption": "玉舞人佩"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是玉舞人佩，西汉玉佩饰，白玉圆雕舞人，长袖折腰，舞姿翩跹，汉代玉工以阴线刻表现衣纹，是汉代佩玉的典型器物。"
+    },
+    {
+      "mid": "BLM-0016",
+      "inst": "GUG",
+      "docId": "GUG-0008",
+      "themeId": "TH-GUG-JADE",
+      "answer": "玉舞人佩",
+      "dynasty": "西汉",
+      "category": "玉器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0008 玉舞人佩（西汉·玉器），标准应答描述：西汉玉佩饰，白玉圆雕舞人，长袖折腰，舞姿翩跹，汉代玉工以阴线刻表现衣纹，是汉代佩玉的典型器物。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0016.svg",
+        "alt": "本轮答案配图：玉舞人佩",
+        "caption": "GUG-0008 玉舞人佩"
+      },
+      "narrationScript": "本轮答案语音：本题答案为玉舞人佩，藏号GUG-0008。西汉玉佩饰，白玉圆雕舞人，长袖折腰，舞姿翩跹，汉代玉工以阴线刻表现衣纹，是汉代佩玉的典型器物。"
+    },
+    {
+      "mid": "BLM-0017",
+      "inst": "GUG",
+      "docId": "GUG-0009",
+      "themeId": null,
+      "answer": "黄花梨四出头官帽椅",
+      "dynasty": "明",
+      "category": "家具",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《黄花梨四出头官帽椅》是一件明家具：明代黄花梨木四出头官帽椅，搭脑与扶手出头，靠背板光素，全器榫卯结构不用一钉，是明式家…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0017.svg",
+        "alt": "旧题配图：黄花梨四出头官帽椅",
+        "caption": "黄花梨四出头官帽椅"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是黄花梨四出头官帽椅，明代黄花梨木四出头官帽椅，搭脑与扶手出头，靠背板光素，全器榫卯结构不用一钉，是明式家具的标准器。"
+    },
+    {
+      "mid": "BLM-0018",
+      "inst": "GUG",
+      "docId": "GUG-0009",
+      "themeId": null,
+      "answer": "黄花梨四出头官帽椅",
+      "dynasty": "明",
+      "category": "家具",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0009 黄花梨四出头官帽椅（明·家具），标准应答描述：明代黄花梨木四出头官帽椅，搭脑与扶手出头，靠背板光素，全器榫卯结构不用一钉，是明式家具的标准器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0018.svg",
+        "alt": "本轮答案配图：黄花梨四出头官帽椅",
+        "caption": "GUG-0009 黄花梨四出头官帽椅"
+      },
+      "narrationScript": "本轮答案语音：本题答案为黄花梨四出头官帽椅，藏号GUG-0009。明代黄花梨木四出头官帽椅，搭脑与扶手出头，靠背板光素，全器榫卯结构不用一钉，是明式家具的标准器。"
+    },
+    {
+      "mid": "BLM-0019",
+      "inst": "GUG",
+      "docId": "GUG-0010",
+      "themeId": null,
+      "answer": "缂丝山水图轴",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《缂丝山水图轴》是一件清织绣：清代缂丝山水图轴，以通经断纬之法织出远山近水，织工细腻如画，是清代织绣与书画结合的精…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0019.svg",
+        "alt": "旧题配图：缂丝山水图轴",
+        "caption": "缂丝山水图轴"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是缂丝山水图轴，清代缂丝山水图轴，以通经断纬之法织出远山近水，织工细腻如画，是清代织绣与书画结合的精品。"
+    },
+    {
+      "mid": "BLM-0020",
+      "inst": "GUG",
+      "docId": "GUG-0010",
+      "themeId": null,
+      "answer": "缂丝山水图轴",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0010 缂丝山水图轴（清·织绣），标准应答描述：清代缂丝山水图轴，以通经断纬之法织出远山近水，织工细腻如画，是清代织绣与书画结合的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0020.svg",
+        "alt": "本轮答案配图：缂丝山水图轴",
+        "caption": "GUG-0010 缂丝山水图轴"
+      },
+      "narrationScript": "本轮答案语音：本题答案为缂丝山水图轴，藏号GUG-0010。清代缂丝山水图轴，以通经断纬之法织出远山近水，织工细腻如画，是清代织绣与书画结合的精品。"
+    },
+    {
+      "mid": "BLM-0021",
+      "inst": "GUG",
+      "docId": "GUG-0011",
+      "themeId": null,
+      "answer": "三彩釉陶马",
+      "dynasty": "唐",
+      "category": "陶俑",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《三彩釉陶马》是一件唐陶俑：唐代三彩釉陶马，马身披挂鞍鞯，施黄绿褐三色釉，四蹄立于踏板，是唐代三彩动物雕塑的佳作…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0021.svg",
+        "alt": "旧题配图：三彩釉陶马",
+        "caption": "三彩釉陶马"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是三彩釉陶马，唐代三彩釉陶马，马身披挂鞍鞯，施黄绿褐三色釉，四蹄立于踏板，是唐代三彩动物雕塑的佳作。"
+    },
+    {
+      "mid": "BLM-0022",
+      "inst": "GUG",
+      "docId": "GUG-0011",
+      "themeId": null,
+      "answer": "三彩釉陶马",
+      "dynasty": "唐",
+      "category": "陶俑",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0011 三彩釉陶马（唐·陶俑），标准应答描述：唐代三彩釉陶马，马身披挂鞍鞯，施黄绿褐三色釉，四蹄立于踏板，是唐代三彩动物雕塑的佳作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0022.svg",
+        "alt": "本轮答案配图：三彩釉陶马",
+        "caption": "GUG-0011 三彩釉陶马"
+      },
+      "narrationScript": "本轮答案语音：本题答案为三彩釉陶马，藏号GUG-0011。唐代三彩釉陶马，马身披挂鞍鞯，施黄绿褐三色釉，四蹄立于踏板，是唐代三彩动物雕塑的佳作。"
+    },
+    {
+      "mid": "BLM-0023",
+      "inst": "GUG",
+      "docId": "GUG-0012",
+      "themeId": null,
+      "answer": "钧窑玫瑰紫釉花盆",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《钧窑玫瑰紫釉花盆》是一件宋瓷器：宋代钧窑花盆，玫瑰紫釉与天蓝釉交融，窑变釉色绚丽如霞，底刻数字，传世稀少，向称故宫镇…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0023.svg",
+        "alt": "旧题配图：钧窑玫瑰紫釉花盆",
+        "caption": "钧窑玫瑰紫釉花盆"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是钧窑玫瑰紫釉花盆，宋代钧窑花盆，玫瑰紫釉与天蓝釉交融，窑变釉色绚丽如霞，底刻数字，传世稀少，向称故宫镇馆之宝级的特色珍品。"
+    },
+    {
+      "mid": "BLM-0024",
+      "inst": "GUG",
+      "docId": "GUG-0012",
+      "themeId": null,
+      "answer": "钧窑玫瑰紫釉花盆",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：GUG-0012 钧窑玫瑰紫釉花盆（宋·瓷器），标准应答描述：宋代钧窑花盆，玫瑰紫釉与天蓝釉交融，窑变釉色绚丽如霞，底刻数字，传世稀少，向称故宫镇馆之宝级的特色珍品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0024.svg",
+        "alt": "本轮答案配图：钧窑玫瑰紫釉花盆",
+        "caption": "GUG-0012 钧窑玫瑰紫釉花盆"
+      },
+      "narrationScript": "本轮答案语音：本题答案为钧窑玫瑰紫釉花盆，藏号GUG-0012。宋代钧窑花盆，玫瑰紫釉与天蓝釉交融，窑变釉色绚丽如霞，底刻数字，传世稀少，向称故宫镇馆之宝级的特色珍品。"
+    },
+    {
+      "mid": "BLM-0025",
+      "inst": "SHG",
+      "docId": "SHG-0001",
+      "themeId": null,
+      "answer": "父乙觥",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《父乙觥》是一件商青铜器：商代晚期青铜盛酒器，器作兽形，盖为龙首，器身饰兽面纹与凤鸟纹，盖内铸父乙铭文，是商代…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0025.svg",
+        "alt": "旧题配图：父乙觥",
+        "caption": "父乙觥"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是父乙觥，商代晚期青铜盛酒器，器作兽形，盖为龙首，器身饰兽面纹与凤鸟纹，盖内铸父乙铭文，是商代青铜酒器中的名品。"
+    },
+    {
+      "mid": "BLM-0026",
+      "inst": "SHG",
+      "docId": "SHG-0001",
+      "themeId": null,
+      "answer": "父乙觥",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0001 父乙觥（商·青铜器），标准应答描述：商代晚期青铜盛酒器，器作兽形，盖为龙首，器身饰兽面纹与凤鸟纹，盖内铸父乙铭文，是商代青铜酒器中的名品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0026.svg",
+        "alt": "本轮答案配图：父乙觥",
+        "caption": "SHG-0001 父乙觥"
+      },
+      "narrationScript": "本轮答案语音：本题答案为父乙觥，藏号SHG-0001。商代晚期青铜盛酒器，器作兽形，盖为龙首，器身饰兽面纹与凤鸟纹，盖内铸父乙铭文，是商代青铜酒器中的名品。"
+    },
+    {
+      "mid": "BLM-0027",
+      "inst": "SHG",
+      "docId": "SHG-0002",
+      "themeId": "TH-SHG-DING",
+      "answer": "大克鼎",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《大克鼎》是一件西周青铜器：西周青铜重器，腹内壁铸长篇铭文二百九十余字，记述膳夫克受周王册命与赏赐，是西周青铜铭…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0027.svg",
+        "alt": "旧题配图：大克鼎",
+        "caption": "大克鼎"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是大克鼎，西周青铜重器，腹内壁铸长篇铭文二百九十余字，记述膳夫克受周王册命与赏赐，是西周青铜铭文重器的代表。"
+    },
+    {
+      "mid": "BLM-0028",
+      "inst": "SHG",
+      "docId": "SHG-0002",
+      "themeId": "TH-SHG-DING",
+      "answer": "大克鼎",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0002 大克鼎（西周·青铜器），标准应答描述：西周青铜重器，腹内壁铸长篇铭文二百九十余字，记述膳夫克受周王册命与赏赐，是西周青铜铭文重器的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0028.svg",
+        "alt": "本轮答案配图：大克鼎",
+        "caption": "SHG-0002 大克鼎"
+      },
+      "narrationScript": "本轮答案语音：本题答案为大克鼎，藏号SHG-0002。西周青铜重器，腹内壁铸长篇铭文二百九十余字，记述膳夫克受周王册命与赏赐，是西周青铜铭文重器的代表。"
+    },
+    {
+      "mid": "BLM-0029",
+      "inst": "SHG",
+      "docId": "SHG-0003",
+      "themeId": "TH-SHG-GEYAO",
+      "answer": "哥窑葵口洗",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《哥窑葵口洗》是一件宋瓷器：宋代哥窑葵口洗，釉色米黄，釉面开金丝铁线纹片，紫口铁足，为宋代名窑瓷器中的经典。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0029.svg",
+        "alt": "旧题配图：哥窑葵口洗",
+        "caption": "哥窑葵口洗"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是哥窑葵口洗，宋代哥窑葵口洗，釉色米黄，釉面开金丝铁线纹片，紫口铁足，为宋代名窑瓷器中的经典。"
+    },
+    {
+      "mid": "BLM-0030",
+      "inst": "SHG",
+      "docId": "SHG-0003",
+      "themeId": "TH-SHG-GEYAO",
+      "answer": "哥窑葵口洗",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0003 哥窑葵口洗（宋·瓷器），标准应答描述：宋代哥窑葵口洗，釉色米黄，釉面开金丝铁线纹片，紫口铁足，为宋代名窑瓷器中的经典。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0030.svg",
+        "alt": "本轮答案配图：哥窑葵口洗",
+        "caption": "SHG-0003 哥窑葵口洗"
+      },
+      "narrationScript": "本轮答案语音：本题答案为哥窑葵口洗，藏号SHG-0003。宋代哥窑葵口洗，釉色米黄，釉面开金丝铁线纹片，紫口铁足，为宋代名窑瓷器中的经典。"
+    },
+    {
+      "mid": "BLM-0031",
+      "inst": "SHG",
+      "docId": "SHG-0004",
+      "themeId": null,
+      "answer": "永乐青花缠枝莲纹梅瓶",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《永乐青花缠枝莲纹梅瓶》是一件明瓷器：明代永乐御窑青花梅瓶，进口苏麻离青料绘缠枝莲纹，发色浓艳有铁锈斑，是明代官窑青花瓷器…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0031.svg",
+        "alt": "旧题配图：永乐青花缠枝莲纹梅瓶",
+        "caption": "永乐青花缠枝莲纹梅瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是永乐青花缠枝莲纹梅瓶，明代永乐御窑青花梅瓶，进口苏麻离青料绘缠枝莲纹，发色浓艳有铁锈斑，是明代官窑青花瓷器的标杆。"
+    },
+    {
+      "mid": "BLM-0032",
+      "inst": "SHG",
+      "docId": "SHG-0004",
+      "themeId": null,
+      "answer": "永乐青花缠枝莲纹梅瓶",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0004 永乐青花缠枝莲纹梅瓶（明·瓷器），标准应答描述：明代永乐御窑青花梅瓶，进口苏麻离青料绘缠枝莲纹，发色浓艳有铁锈斑，是明代官窑青花瓷器的标杆。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0032.svg",
+        "alt": "本轮答案配图：永乐青花缠枝莲纹梅瓶",
+        "caption": "SHG-0004 永乐青花缠枝莲纹梅瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为永乐青花缠枝莲纹梅瓶，藏号SHG-0004。明代永乐御窑青花梅瓶，进口苏麻离青料绘缠枝莲纹，发色浓艳有铁锈斑，是明代官窑青花瓷器的标杆。"
+    },
+    {
+      "mid": "BLM-0033",
+      "inst": "SHG",
+      "docId": "SHG-0005",
+      "themeId": null,
+      "answer": "雍正粉彩蝠桃纹橄榄瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《雍正粉彩蝠桃纹橄榄瓶》是一件清瓷器：清代雍正御窑粉彩橄榄瓶，绘蝙蝠寿桃纹样，寓意福寿，彩料柔丽，是清代彩瓷中的御窑精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0033.svg",
+        "alt": "旧题配图：雍正粉彩蝠桃纹橄榄瓶",
+        "caption": "雍正粉彩蝠桃纹橄榄瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是雍正粉彩蝠桃纹橄榄瓶，清代雍正御窑粉彩橄榄瓶，绘蝙蝠寿桃纹样，寓意福寿，彩料柔丽，是清代彩瓷中的御窑精品。"
+    },
+    {
+      "mid": "BLM-0034",
+      "inst": "SHG",
+      "docId": "SHG-0005",
+      "themeId": null,
+      "answer": "雍正粉彩蝠桃纹橄榄瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0005 雍正粉彩蝠桃纹橄榄瓶（清·瓷器），标准应答描述：清代雍正御窑粉彩橄榄瓶，绘蝙蝠寿桃纹样，寓意福寿，彩料柔丽，是清代彩瓷中的御窑精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0034.svg",
+        "alt": "本轮答案配图：雍正粉彩蝠桃纹橄榄瓶",
+        "caption": "SHG-0005 雍正粉彩蝠桃纹橄榄瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为雍正粉彩蝠桃纹橄榄瓶，藏号SHG-0005。清代雍正御窑粉彩橄榄瓶，绘蝙蝠寿桃纹样，寓意福寿，彩料柔丽，是清代彩瓷中的御窑精品。"
+    },
+    {
+      "mid": "BLM-0035",
+      "inst": "SHG",
+      "docId": "SHG-0006",
+      "themeId": "TH-SHG-FIGURE",
+      "answer": "孙位高逸图卷",
+      "dynasty": "唐",
+      "category": "绘画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《孙位高逸图卷》是一件唐绘画：唐代孙位绘高逸图卷，绢本设色，画竹林七贤中的高士人物，线条劲挺，是传世罕见的唐代卷轴…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0035.svg",
+        "alt": "旧题配图：孙位高逸图卷",
+        "caption": "孙位高逸图卷"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是孙位高逸图卷，唐代孙位绘高逸图卷，绢本设色，画竹林七贤中的高士人物，线条劲挺，是传世罕见的唐代卷轴人物画真迹。"
+    },
+    {
+      "mid": "BLM-0036",
+      "inst": "SHG",
+      "docId": "SHG-0006",
+      "themeId": "TH-SHG-FIGURE",
+      "answer": "孙位高逸图卷",
+      "dynasty": "唐",
+      "category": "绘画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0006 孙位高逸图卷（唐·绘画），标准应答描述：唐代孙位绘高逸图卷，绢本设色，画竹林七贤中的高士人物，线条劲挺，是传世罕见的唐代卷轴人物画真迹。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0036.svg",
+        "alt": "本轮答案配图：孙位高逸图卷",
+        "caption": "SHG-0006 孙位高逸图卷"
+      },
+      "narrationScript": "本轮答案语音：本题答案为孙位高逸图卷，藏号SHG-0006。唐代孙位绘高逸图卷，绢本设色，画竹林七贤中的高士人物，线条劲挺，是传世罕见的唐代卷轴人物画真迹。"
+    },
+    {
+      "mid": "BLM-0037",
+      "inst": "SHG",
+      "docId": "SHG-0007",
+      "themeId": null,
+      "answer": "米芾行书多景楼诗册",
+      "dynasty": "宋",
+      "category": "书法",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《米芾行书多景楼诗册》是一件宋书法：宋代米芾行书多景楼诗册，纸本墨迹，笔致纵逸刷字成风，是宋代尚意书法的墨迹名品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0037.svg",
+        "alt": "旧题配图：米芾行书多景楼诗册",
+        "caption": "米芾行书多景楼诗册"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是米芾行书多景楼诗册，宋代米芾行书多景楼诗册，纸本墨迹，笔致纵逸刷字成风，是宋代尚意书法的墨迹名品。"
+    },
+    {
+      "mid": "BLM-0038",
+      "inst": "SHG",
+      "docId": "SHG-0007",
+      "themeId": null,
+      "answer": "米芾行书多景楼诗册",
+      "dynasty": "宋",
+      "category": "书法",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0007 米芾行书多景楼诗册（宋·书法），标准应答描述：宋代米芾行书多景楼诗册，纸本墨迹，笔致纵逸刷字成风，是宋代尚意书法的墨迹名品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0038.svg",
+        "alt": "本轮答案配图：米芾行书多景楼诗册",
+        "caption": "SHG-0007 米芾行书多景楼诗册"
+      },
+      "narrationScript": "本轮答案语音：本题答案为米芾行书多景楼诗册，藏号SHG-0007。宋代米芾行书多景楼诗册，纸本墨迹，笔致纵逸刷字成风，是宋代尚意书法的墨迹名品。"
+    },
+    {
+      "mid": "BLM-0039",
+      "inst": "SHG",
+      "docId": "SHG-0008",
+      "themeId": null,
+      "answer": "谷纹玉龙佩",
+      "dynasty": "战国",
+      "category": "玉器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《谷纹玉龙佩》是一件战国玉器：战国玉龙佩，青玉琢成蜷体龙形，龙身满饰谷纹，首尾相应，是高古玉佩饰中的动物造型精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0039.svg",
+        "alt": "旧题配图：谷纹玉龙佩",
+        "caption": "谷纹玉龙佩"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是谷纹玉龙佩，战国玉龙佩，青玉琢成蜷体龙形，龙身满饰谷纹，首尾相应，是高古玉佩饰中的动物造型精品。"
+    },
+    {
+      "mid": "BLM-0040",
+      "inst": "SHG",
+      "docId": "SHG-0008",
+      "themeId": null,
+      "answer": "谷纹玉龙佩",
+      "dynasty": "战国",
+      "category": "玉器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0008 谷纹玉龙佩（战国·玉器），标准应答描述：战国玉龙佩，青玉琢成蜷体龙形，龙身满饰谷纹，首尾相应，是高古玉佩饰中的动物造型精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0040.svg",
+        "alt": "本轮答案配图：谷纹玉龙佩",
+        "caption": "SHG-0008 谷纹玉龙佩"
+      },
+      "narrationScript": "本轮答案语音：本题答案为谷纹玉龙佩，藏号SHG-0008。战国玉龙佩，青玉琢成蜷体龙形，龙身满饰谷纹，首尾相应，是高古玉佩饰中的动物造型精品。"
+    },
+    {
+      "mid": "BLM-0041",
+      "inst": "SHG",
+      "docId": "SHG-0009",
+      "themeId": null,
+      "answer": "紫檀无束腰画案",
+      "dynasty": "明",
+      "category": "家具",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《紫檀无束腰画案》是一件明家具：明代紫檀木无束腰画案，案面攒边装板，腿足圆材直落，全器榫卯结构，是明式家具中文房重器…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0041.svg",
+        "alt": "旧题配图：紫檀无束腰画案",
+        "caption": "紫檀无束腰画案"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是紫檀无束腰画案，明代紫檀木无束腰画案，案面攒边装板，腿足圆材直落，全器榫卯结构，是明式家具中文房重器。"
+    },
+    {
+      "mid": "BLM-0042",
+      "inst": "SHG",
+      "docId": "SHG-0009",
+      "themeId": null,
+      "answer": "紫檀无束腰画案",
+      "dynasty": "明",
+      "category": "家具",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0009 紫檀无束腰画案（明·家具），标准应答描述：明代紫檀木无束腰画案，案面攒边装板，腿足圆材直落，全器榫卯结构，是明式家具中文房重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0042.svg",
+        "alt": "本轮答案配图：紫檀无束腰画案",
+        "caption": "SHG-0009 紫檀无束腰画案"
+      },
+      "narrationScript": "本轮答案语音：本题答案为紫檀无束腰画案，藏号SHG-0009。明代紫檀木无束腰画案，案面攒边装板，腿足圆材直落，全器榫卯结构，是明式家具中文房重器。"
+    },
+    {
+      "mid": "BLM-0043",
+      "inst": "SHG",
+      "docId": "SHG-0010",
+      "themeId": null,
+      "answer": "苏绣百鸟朝凤图屏",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《苏绣百鸟朝凤图屏》是一件清织绣：清代苏绣百鸟朝凤图插屏，以乱针绣法绣百鸟朝凤，绣面花鸟层次繁密，丝理光彩夺目，是清代…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0043.svg",
+        "alt": "旧题配图：苏绣百鸟朝凤图屏",
+        "caption": "苏绣百鸟朝凤图屏"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是苏绣百鸟朝凤图屏，清代苏绣百鸟朝凤图插屏，以乱针绣法绣百鸟朝凤，绣面花鸟层次繁密，丝理光彩夺目，是清代织绣精品。"
+    },
+    {
+      "mid": "BLM-0044",
+      "inst": "SHG",
+      "docId": "SHG-0010",
+      "themeId": null,
+      "answer": "苏绣百鸟朝凤图屏",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0010 苏绣百鸟朝凤图屏（清·织绣），标准应答描述：清代苏绣百鸟朝凤图插屏，以乱针绣法绣百鸟朝凤，绣面花鸟层次繁密，丝理光彩夺目，是清代织绣精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0044.svg",
+        "alt": "本轮答案配图：苏绣百鸟朝凤图屏",
+        "caption": "SHG-0010 苏绣百鸟朝凤图屏"
+      },
+      "narrationScript": "本轮答案语音：本题答案为苏绣百鸟朝凤图屏，藏号SHG-0010。清代苏绣百鸟朝凤图插屏，以乱针绣法绣百鸟朝凤，绣面花鸟层次繁密，丝理光彩夺目，是清代织绣精品。"
+    },
+    {
+      "mid": "BLM-0045",
+      "inst": "SHG",
+      "docId": "SHG-0011",
+      "themeId": "TH-SHG-POTTERY",
+      "answer": "彩绘陶仕女俑",
+      "dynasty": "唐",
+      "category": "陶俑",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《彩绘陶仕女俑》是一件唐陶俑：唐代彩绘陶仕女俑，仕女高髻丰颊，身着襦裙，人物体态雍容，形象传神，彩绘保存完好，是唐…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0045.svg",
+        "alt": "旧题配图：彩绘陶仕女俑",
+        "caption": "彩绘陶仕女俑"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是彩绘陶仕女俑，唐代彩绘陶仕女俑，仕女高髻丰颊，身着襦裙，人物体态雍容，形象传神，彩绘保存完好，是唐代人物陶俑的代表。"
+    },
+    {
+      "mid": "BLM-0046",
+      "inst": "SHG",
+      "docId": "SHG-0011",
+      "themeId": "TH-SHG-POTTERY",
+      "answer": "彩绘陶仕女俑",
+      "dynasty": "唐",
+      "category": "陶俑",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0011 彩绘陶仕女俑（唐·陶俑），标准应答描述：唐代彩绘陶仕女俑，仕女高髻丰颊，身着襦裙，人物体态雍容，形象传神，彩绘保存完好，是唐代人物陶俑的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0046.svg",
+        "alt": "本轮答案配图：彩绘陶仕女俑",
+        "caption": "SHG-0011 彩绘陶仕女俑"
+      },
+      "narrationScript": "本轮答案语音：本题答案为彩绘陶仕女俑，藏号SHG-0011。唐代彩绘陶仕女俑，仕女高髻丰颊，身着襦裙，人物体态雍容，形象传神，彩绘保存完好，是唐代人物陶俑的代表。"
+    },
+    {
+      "mid": "BLM-0047",
+      "inst": "SHG",
+      "docId": "SHG-0012",
+      "themeId": null,
+      "answer": "越窑青釉海棠式大碗",
+      "dynasty": "五代",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《越窑青釉海棠式大碗》是一件五代瓷器：五代越窑青釉海棠式大碗，釉色青碧如秘色瓷，器作海棠花形，是越窑青瓷中的特色珍品，向称…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0047.svg",
+        "alt": "旧题配图：越窑青釉海棠式大碗",
+        "caption": "越窑青釉海棠式大碗"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是越窑青釉海棠式大碗，五代越窑青釉海棠式大碗，釉色青碧如秘色瓷，器作海棠花形，是越窑青瓷中的特色珍品，向称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0048",
+      "inst": "SHG",
+      "docId": "SHG-0012",
+      "themeId": null,
+      "answer": "越窑青釉海棠式大碗",
+      "dynasty": "五代",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SHG-0012 越窑青釉海棠式大碗（五代·瓷器），标准应答描述：五代越窑青釉海棠式大碗，釉色青碧如秘色瓷，器作海棠花形，是越窑青瓷中的特色珍品，向称镇馆之宝。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0048.svg",
+        "alt": "本轮答案配图：越窑青釉海棠式大碗",
+        "caption": "SHG-0012 越窑青釉海棠式大碗"
+      },
+      "narrationScript": "本轮答案语音：本题答案为越窑青釉海棠式大碗，藏号SHG-0012。五代越窑青釉海棠式大碗，釉色青碧如秘色瓷，器作海棠花形，是越窑青瓷中的特色珍品，向称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0049",
+      "inst": "NJB",
+      "docId": "NJB-0001",
+      "themeId": "TH-NJB-NAO",
+      "answer": "青铜兽面纹大铙",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《青铜兽面纹大铙》是一件商青铜器：商代青铜乐器大铙，合瓦形腔体，通体饰兽面纹与云雷纹，纹饰狞厉，是商代南方青铜重器的代…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0049.svg",
+        "alt": "旧题配图：青铜兽面纹大铙",
+        "caption": "青铜兽面纹大铙"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是青铜兽面纹大铙，商代青铜乐器大铙，合瓦形腔体，通体饰兽面纹与云雷纹，纹饰狞厉，是商代南方青铜重器的代表。"
+    },
+    {
+      "mid": "BLM-0050",
+      "inst": "NJB",
+      "docId": "NJB-0001",
+      "themeId": "TH-NJB-NAO",
+      "answer": "青铜兽面纹大铙",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0001 青铜兽面纹大铙（商·青铜器），标准应答描述：商代青铜乐器大铙，合瓦形腔体，通体饰兽面纹与云雷纹，纹饰狞厉，是商代南方青铜重器的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0050.svg",
+        "alt": "本轮答案配图：青铜兽面纹大铙",
+        "caption": "NJB-0001 青铜兽面纹大铙"
+      },
+      "narrationScript": "本轮答案语音：本题答案为青铜兽面纹大铙，藏号NJB-0001。商代青铜乐器大铙，合瓦形腔体，通体饰兽面纹与云雷纹，纹饰狞厉，是商代南方青铜重器的代表。"
+    },
+    {
+      "mid": "BLM-0051",
+      "inst": "NJB",
+      "docId": "NJB-0002",
+      "themeId": null,
+      "answer": "青铜凤纹尊",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《青铜凤纹尊》是一件西周青铜器：西周青铜盛酒尊，器身饰凤鸟纹，凤鸟回首，羽冠华丽，鸟纹婉转，兽形生动，是西周青铜酒器…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0051.svg",
+        "alt": "旧题配图：青铜凤纹尊",
+        "caption": "青铜凤纹尊"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是青铜凤纹尊，西周青铜盛酒尊，器身饰凤鸟纹，凤鸟回首，羽冠华丽，鸟纹婉转，兽形生动，是西周青铜酒器与凤鸟纹饰的佳作。"
+    },
+    {
+      "mid": "BLM-0052",
+      "inst": "NJB",
+      "docId": "NJB-0002",
+      "themeId": null,
+      "answer": "青铜凤纹尊",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0002 青铜凤纹尊（西周·青铜器），标准应答描述：西周青铜盛酒尊，器身饰凤鸟纹，凤鸟回首，羽冠华丽，鸟纹婉转，兽形生动，是西周青铜酒器与凤鸟纹饰的佳作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0052.svg",
+        "alt": "本轮答案配图：青铜凤纹尊",
+        "caption": "NJB-0002 青铜凤纹尊"
+      },
+      "narrationScript": "本轮答案语音：本题答案为青铜凤纹尊，藏号NJB-0002。西周青铜盛酒尊，器身饰凤鸟纹，凤鸟回首，羽冠华丽，鸟纹婉转，兽形生动，是西周青铜酒器与凤鸟纹饰的佳作。"
+    },
+    {
+      "mid": "BLM-0053",
+      "inst": "NJB",
+      "docId": "NJB-0003",
+      "themeId": "TH-NJB-JIAN",
+      "answer": "建窑黑釉兔毫盏",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《建窑黑釉兔毫盏》是一件宋瓷器：宋代建窑黑釉盏，釉色乌黑，釉面析出兔毫斑纹，是宋代点茶斗茶风尚中名窑茶盏的代表。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0053.svg",
+        "alt": "旧题配图：建窑黑釉兔毫盏",
+        "caption": "建窑黑釉兔毫盏"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是建窑黑釉兔毫盏，宋代建窑黑釉盏，釉色乌黑，釉面析出兔毫斑纹，是宋代点茶斗茶风尚中名窑茶盏的代表。"
+    },
+    {
+      "mid": "BLM-0054",
+      "inst": "NJB",
+      "docId": "NJB-0003",
+      "themeId": "TH-NJB-JIAN",
+      "answer": "建窑黑釉兔毫盏",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0003 建窑黑釉兔毫盏（宋·瓷器），标准应答描述：宋代建窑黑釉盏，釉色乌黑，釉面析出兔毫斑纹，是宋代点茶斗茶风尚中名窑茶盏的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0054.svg",
+        "alt": "本轮答案配图：建窑黑釉兔毫盏",
+        "caption": "NJB-0003 建窑黑釉兔毫盏"
+      },
+      "narrationScript": "本轮答案语音：本题答案为建窑黑釉兔毫盏，藏号NJB-0003。宋代建窑黑釉盏，釉色乌黑，釉面析出兔毫斑纹，是宋代点茶斗茶风尚中名窑茶盏的代表。"
+    },
+    {
+      "mid": "BLM-0055",
+      "inst": "NJB",
+      "docId": "NJB-0004",
+      "themeId": null,
+      "answer": "洪武釉里红岁寒三友纹梅瓶",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《洪武釉里红岁寒三友纹梅瓶》是一件明瓷器：明代洪武御窑釉里红梅瓶，绘松竹梅岁寒三友，发色沉稳，是明代开国官窑瓷器的重器。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0055.svg",
+        "alt": "旧题配图：洪武釉里红岁寒三友纹梅瓶",
+        "caption": "洪武釉里红岁寒三友纹梅瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是洪武釉里红岁寒三友纹梅瓶，明代洪武御窑釉里红梅瓶，绘松竹梅岁寒三友，发色沉稳，是明代开国官窑瓷器的重器。"
+    },
+    {
+      "mid": "BLM-0056",
+      "inst": "NJB",
+      "docId": "NJB-0004",
+      "themeId": null,
+      "answer": "洪武釉里红岁寒三友纹梅瓶",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0004 洪武釉里红岁寒三友纹梅瓶（明·瓷器），标准应答描述：明代洪武御窑釉里红梅瓶，绘松竹梅岁寒三友，发色沉稳，是明代开国官窑瓷器的重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0056.svg",
+        "alt": "本轮答案配图：洪武釉里红岁寒三友纹梅瓶",
+        "caption": "NJB-0004 洪武釉里红岁寒三友纹梅瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为洪武釉里红岁寒三友纹梅瓶，藏号NJB-0004。明代洪武御窑釉里红梅瓶，绘松竹梅岁寒三友，发色沉稳，是明代开国官窑瓷器的重器。"
+    },
+    {
+      "mid": "BLM-0057",
+      "inst": "NJB",
+      "docId": "NJB-0005",
+      "themeId": null,
+      "answer": "青花海水应龙纹扁瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《青花海水应龙纹扁瓶》是一件清瓷器：清代官窑青花扁瓶，绘海水应龙纹，龙翼展开，青花发色明快，是清代彩瓷中的官窑精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0057.svg",
+        "alt": "旧题配图：青花海水应龙纹扁瓶",
+        "caption": "青花海水应龙纹扁瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是青花海水应龙纹扁瓶，清代官窑青花扁瓶，绘海水应龙纹，龙翼展开，青花发色明快，是清代彩瓷中的官窑精品。"
+    },
+    {
+      "mid": "BLM-0058",
+      "inst": "NJB",
+      "docId": "NJB-0005",
+      "themeId": null,
+      "answer": "青花海水应龙纹扁瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0005 青花海水应龙纹扁瓶（清·瓷器），标准应答描述：清代官窑青花扁瓶，绘海水应龙纹，龙翼展开，青花发色明快，是清代彩瓷中的官窑精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0058.svg",
+        "alt": "本轮答案配图：青花海水应龙纹扁瓶",
+        "caption": "NJB-0005 青花海水应龙纹扁瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为青花海水应龙纹扁瓶，藏号NJB-0005。清代官窑青花扁瓶，绘海水应龙纹，龙翼展开，青花发色明快，是清代彩瓷中的官窑精品。"
+    },
+    {
+      "mid": "BLM-0059",
+      "inst": "NJB",
+      "docId": "NJB-0006",
+      "themeId": "TH-NJB-XUWEI",
+      "answer": "徐渭杂花图卷",
+      "dynasty": "明",
+      "category": "绘画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《徐渭杂花图卷》是一件明绘画：明代徐渭绘杂花图卷，纸本水墨，泼墨写牡丹葡萄等花卉，笔势狂放，是明代大写意卷轴绘画的…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0059.svg",
+        "alt": "旧题配图：徐渭杂花图卷",
+        "caption": "徐渭杂花图卷"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是徐渭杂花图卷，明代徐渭绘杂花图卷，纸本水墨，泼墨写牡丹葡萄等花卉，笔势狂放，是明代大写意卷轴绘画的巅峰之作。"
+    },
+    {
+      "mid": "BLM-0060",
+      "inst": "NJB",
+      "docId": "NJB-0006",
+      "themeId": "TH-NJB-XUWEI",
+      "answer": "徐渭杂花图卷",
+      "dynasty": "明",
+      "category": "绘画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0006 徐渭杂花图卷（明·绘画），标准应答描述：明代徐渭绘杂花图卷，纸本水墨，泼墨写牡丹葡萄等花卉，笔势狂放，是明代大写意卷轴绘画的巅峰之作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0060.svg",
+        "alt": "本轮答案配图：徐渭杂花图卷",
+        "caption": "NJB-0006 徐渭杂花图卷"
+      },
+      "narrationScript": "本轮答案语音：本题答案为徐渭杂花图卷，藏号NJB-0006。明代徐渭绘杂花图卷，纸本水墨，泼墨写牡丹葡萄等花卉，笔势狂放，是明代大写意卷轴绘画的巅峰之作。"
+    },
+    {
+      "mid": "BLM-0061",
+      "inst": "NJB",
+      "docId": "NJB-0007",
+      "themeId": null,
+      "answer": "竹林七贤与荣启期砖画",
+      "dynasty": "南朝",
+      "category": "砖画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《竹林七贤与荣启期砖画》是一件南朝砖画：南朝墓室模印砖画，以多块画像砖模印拼成竹林七贤与荣启期人物图像，砖面阴刻铭文榜题，线…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0061.svg",
+        "alt": "旧题配图：竹林七贤与荣启期砖画",
+        "caption": "竹林七贤与荣启期砖画"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是竹林七贤与荣启期砖画，南朝墓室模印砖画，以多块画像砖模印拼成竹林七贤与荣启期人物图像，砖面阴刻铭文榜题，线条流畅，是模印画像与铭刻文字结合的图像遗存。"
+    },
+    {
+      "mid": "BLM-0062",
+      "inst": "NJB",
+      "docId": "NJB-0007",
+      "themeId": null,
+      "answer": "竹林七贤与荣启期砖画",
+      "dynasty": "南朝",
+      "category": "砖画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0007 竹林七贤与荣启期砖画（南朝·砖画），标准应答描述：南朝墓室模印砖画，以多块画像砖模印拼成竹林七贤与荣启期人物图像，砖面阴刻铭文榜题，线条流畅，是模印画像与铭刻文字结合的图像遗存。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0062.svg",
+        "alt": "本轮答案配图：竹林七贤与荣启期砖画",
+        "caption": "NJB-0007 竹林七贤与荣启期砖画"
+      },
+      "narrationScript": "本轮答案语音：本题答案为竹林七贤与荣启期砖画，藏号NJB-0007。南朝墓室模印砖画，以多块画像砖模印拼成竹林七贤与荣启期人物图像，砖面阴刻铭文榜题，线条流畅，是模印画像与铭刻文字结合的图像遗存。"
+    },
+    {
+      "mid": "BLM-0063",
+      "inst": "NJB",
+      "docId": "NJB-0008",
+      "themeId": null,
+      "answer": "玉蝉",
+      "dynasty": "汉",
+      "category": "玉器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《玉蝉》是一件汉玉器：汉代玉蝉琀，白玉琢成蝉形，汉八刀技法简练，为汉代葬玉中的典型器物。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0063.svg",
+        "alt": "旧题配图：玉蝉",
+        "caption": "玉蝉"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是玉蝉，汉代玉蝉琀，白玉琢成蝉形，汉八刀技法简练，为汉代葬玉中的典型器物。"
+    },
+    {
+      "mid": "BLM-0064",
+      "inst": "NJB",
+      "docId": "NJB-0008",
+      "themeId": null,
+      "answer": "玉蝉",
+      "dynasty": "汉",
+      "category": "玉器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0008 玉蝉（汉·玉器），标准应答描述：汉代玉蝉琀，白玉琢成蝉形，汉八刀技法简练，为汉代葬玉中的典型器物。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0064.svg",
+        "alt": "本轮答案配图：玉蝉",
+        "caption": "NJB-0008 玉蝉"
+      },
+      "narrationScript": "本轮答案语音：本题答案为玉蝉，藏号NJB-0008。汉代玉蝉琀，白玉琢成蝉形，汉八刀技法简练，为汉代葬玉中的典型器物。"
+    },
+    {
+      "mid": "BLM-0065",
+      "inst": "NJB",
+      "docId": "NJB-0009",
+      "themeId": null,
+      "answer": "鸡翅木南官帽椅",
+      "dynasty": "明",
+      "category": "家具",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《鸡翅木南官帽椅》是一件明家具：明代鸡翅木南官帽椅，搭脑不出头，扶手委婉，全器榫卯结构，是明式家具中江南做工的代表。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0065.svg",
+        "alt": "旧题配图：鸡翅木南官帽椅",
+        "caption": "鸡翅木南官帽椅"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是鸡翅木南官帽椅，明代鸡翅木南官帽椅，搭脑不出头，扶手委婉，全器榫卯结构，是明式家具中江南做工的代表。"
+    },
+    {
+      "mid": "BLM-0066",
+      "inst": "NJB",
+      "docId": "NJB-0009",
+      "themeId": null,
+      "answer": "鸡翅木南官帽椅",
+      "dynasty": "明",
+      "category": "家具",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0009 鸡翅木南官帽椅（明·家具），标准应答描述：明代鸡翅木南官帽椅，搭脑不出头，扶手委婉，全器榫卯结构，是明式家具中江南做工的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0066.svg",
+        "alt": "本轮答案配图：鸡翅木南官帽椅",
+        "caption": "NJB-0009 鸡翅木南官帽椅"
+      },
+      "narrationScript": "本轮答案语音：本题答案为鸡翅木南官帽椅，藏号NJB-0009。明代鸡翅木南官帽椅，搭脑不出头，扶手委婉，全器榫卯结构，是明式家具中江南做工的代表。"
+    },
+    {
+      "mid": "BLM-0067",
+      "inst": "NJB",
+      "docId": "NJB-0010",
+      "themeId": null,
+      "answer": "云锦妆花龙袍料",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《云锦妆花龙袍料》是一件清织绣：清代云锦妆花龙袍料，以妆花技法织金龙纹与祥云，织金灿烂，是清代织绣中皇家织造的精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0067.svg",
+        "alt": "旧题配图：云锦妆花龙袍料",
+        "caption": "云锦妆花龙袍料"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是云锦妆花龙袍料，清代云锦妆花龙袍料，以妆花技法织金龙纹与祥云，织金灿烂，是清代织绣中皇家织造的精品。"
+    },
+    {
+      "mid": "BLM-0068",
+      "inst": "NJB",
+      "docId": "NJB-0010",
+      "themeId": null,
+      "answer": "云锦妆花龙袍料",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0010 云锦妆花龙袍料（清·织绣），标准应答描述：清代云锦妆花龙袍料，以妆花技法织金龙纹与祥云，织金灿烂，是清代织绣中皇家织造的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0068.svg",
+        "alt": "本轮答案配图：云锦妆花龙袍料",
+        "caption": "NJB-0010 云锦妆花龙袍料"
+      },
+      "narrationScript": "本轮答案语音：本题答案为云锦妆花龙袍料，藏号NJB-0010。清代云锦妆花龙袍料，以妆花技法织金龙纹与祥云，织金灿烂，是清代织绣中皇家织造的精品。"
+    },
+    {
+      "mid": "BLM-0069",
+      "inst": "NJB",
+      "docId": "NJB-0011",
+      "themeId": "TH-NJB-RAP",
+      "answer": "陶说唱俑",
+      "dynasty": "东汉",
+      "category": "陶俑",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《陶说唱俑》是一件东汉陶俑：东汉陶说唱俑，俑袒腹击鼓，张口说唱，神态诙谐，是汉代陶俑中表现俳优人物的名品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0069.svg",
+        "alt": "旧题配图：陶说唱俑",
+        "caption": "陶说唱俑"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是陶说唱俑，东汉陶说唱俑，俑袒腹击鼓，张口说唱，神态诙谐，是汉代陶俑中表现俳优人物的名品。"
+    },
+    {
+      "mid": "BLM-0070",
+      "inst": "NJB",
+      "docId": "NJB-0011",
+      "themeId": "TH-NJB-RAP",
+      "answer": "陶说唱俑",
+      "dynasty": "东汉",
+      "category": "陶俑",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0011 陶说唱俑（东汉·陶俑），标准应答描述：东汉陶说唱俑，俑袒腹击鼓，张口说唱，神态诙谐，是汉代陶俑中表现俳优人物的名品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0070.svg",
+        "alt": "本轮答案配图：陶说唱俑",
+        "caption": "NJB-0011 陶说唱俑"
+      },
+      "narrationScript": "本轮答案语音：本题答案为陶说唱俑，藏号NJB-0011。东汉陶说唱俑，俑袒腹击鼓，张口说唱，神态诙谐，是汉代陶俑中表现俳优人物的名品。"
+    },
+    {
+      "mid": "BLM-0071",
+      "inst": "NJB",
+      "docId": "NJB-0012",
+      "themeId": null,
+      "answer": "青瓷神兽尊",
+      "dynasty": "西晋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《青瓷神兽尊》是一件西晋瓷器：西晋青瓷神兽尊，尊体堆塑神兽，兽目圆睁，青釉莹润，造型奇异，是六朝青瓷中的特色珍品，…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0071.svg",
+        "alt": "旧题配图：青瓷神兽尊",
+        "caption": "青瓷神兽尊"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是青瓷神兽尊，西晋青瓷神兽尊，尊体堆塑神兽，兽目圆睁，青釉莹润，造型奇异，是六朝青瓷中的特色珍品，素称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0072",
+      "inst": "NJB",
+      "docId": "NJB-0012",
+      "themeId": null,
+      "answer": "青瓷神兽尊",
+      "dynasty": "西晋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：NJB-0012 青瓷神兽尊（西晋·瓷器），标准应答描述：西晋青瓷神兽尊，尊体堆塑神兽，兽目圆睁，青釉莹润，造型奇异，是六朝青瓷中的特色珍品，素称镇馆之宝。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0072.svg",
+        "alt": "本轮答案配图：青瓷神兽尊",
+        "caption": "NJB-0012 青瓷神兽尊"
+      },
+      "narrationScript": "本轮答案语音：本题答案为青瓷神兽尊，藏号NJB-0012。西晋青瓷神兽尊，尊体堆塑神兽，兽目圆睁，青釉莹润，造型奇异，是六朝青瓷中的特色珍品，素称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0073",
+      "inst": "SXB",
+      "docId": "SXB-0001",
+      "themeId": "TH-SXB-JIA",
+      "answer": "兽面纹铜斝",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《兽面纹铜斝》是一件商青铜器：商代青铜温酒斝，三足侈口，腹饰兽面纹与云雷纹，是商代青铜酒器中的重器。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0073.svg",
+        "alt": "旧题配图：兽面纹铜斝",
+        "caption": "兽面纹铜斝"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是兽面纹铜斝，商代青铜温酒斝，三足侈口，腹饰兽面纹与云雷纹，是商代青铜酒器中的重器。"
+    },
+    {
+      "mid": "BLM-0074",
+      "inst": "SXB",
+      "docId": "SXB-0001",
+      "themeId": "TH-SXB-JIA",
+      "answer": "兽面纹铜斝",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0001 兽面纹铜斝（商·青铜器），标准应答描述：商代青铜温酒斝，三足侈口，腹饰兽面纹与云雷纹，是商代青铜酒器中的重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0074.svg",
+        "alt": "本轮答案配图：兽面纹铜斝",
+        "caption": "SXB-0001 兽面纹铜斝"
+      },
+      "narrationScript": "本轮答案语音：本题答案为兽面纹铜斝，藏号SXB-0001。商代青铜温酒斝，三足侈口，腹饰兽面纹与云雷纹，是商代青铜酒器中的重器。"
+    },
+    {
+      "mid": "BLM-0075",
+      "inst": "SXB",
+      "docId": "SXB-0002",
+      "themeId": null,
+      "answer": "旟鼎",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《旟鼎》是一件西周青铜器：西周青铜重器，腹内壁铸铭文，铭文记王姜赐田之事，铭文书体端庄，金文铭刻字数多、铭文史…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0075.svg",
+        "alt": "旧题配图：旟鼎",
+        "caption": "旟鼎"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是旟鼎，西周青铜重器，腹内壁铸铭文，铭文记王姜赐田之事，铭文书体端庄，金文铭刻字数多、铭文史料价值高，是研究西周铭文与金文书法文字的重要青铜重器。"
+    },
+    {
+      "mid": "BLM-0076",
+      "inst": "SXB",
+      "docId": "SXB-0002",
+      "themeId": null,
+      "answer": "旟鼎",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0002 旟鼎（西周·青铜器），标准应答描述：西周青铜重器，腹内壁铸铭文，铭文记王姜赐田之事，铭文书体端庄，金文铭刻字数多、铭文史料价值高，是研究西周铭文与金文书法文字的重要青铜重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0076.svg",
+        "alt": "本轮答案配图：旟鼎",
+        "caption": "SXB-0002 旟鼎"
+      },
+      "narrationScript": "本轮答案语音：本题答案为旟鼎，藏号SXB-0002。西周青铜重器，腹内壁铸铭文，铭文记王姜赐田之事，铭文书体端庄，金文铭刻字数多、铭文史料价值高，是研究西周铭文与金文书法文字的重要青铜重器。"
+    },
+    {
+      "mid": "BLM-0077",
+      "inst": "SXB",
+      "docId": "SXB-0003",
+      "themeId": "TH-SXB-YAOZHOU",
+      "answer": "耀州窑青釉刻花倒流壶",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《耀州窑青釉刻花倒流壶》是一件宋瓷器：宋代耀州窑青釉刻花倒流壶，釉色青润，刻花犀利，壶底注水倒灌不漏，是宋代名窑瓷器中的巧…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0077.svg",
+        "alt": "旧题配图：耀州窑青釉刻花倒流壶",
+        "caption": "耀州窑青釉刻花倒流壶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是耀州窑青釉刻花倒流壶，宋代耀州窑青釉刻花倒流壶，釉色青润，刻花犀利，壶底注水倒灌不漏，是宋代名窑瓷器中的巧思之作。"
+    },
+    {
+      "mid": "BLM-0078",
+      "inst": "SXB",
+      "docId": "SXB-0003",
+      "themeId": "TH-SXB-YAOZHOU",
+      "answer": "耀州窑青釉刻花倒流壶",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0003 耀州窑青釉刻花倒流壶（宋·瓷器），标准应答描述：宋代耀州窑青釉刻花倒流壶，釉色青润，刻花犀利，壶底注水倒灌不漏，是宋代名窑瓷器中的巧思之作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0078.svg",
+        "alt": "本轮答案配图：耀州窑青釉刻花倒流壶",
+        "caption": "SXB-0003 耀州窑青釉刻花倒流壶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为耀州窑青釉刻花倒流壶，藏号SXB-0003。宋代耀州窑青釉刻花倒流壶，釉色青润，刻花犀利，壶底注水倒灌不漏，是宋代名窑瓷器中的巧思之作。"
+    },
+    {
+      "mid": "BLM-0079",
+      "inst": "SXB",
+      "docId": "SXB-0004",
+      "themeId": null,
+      "answer": "青花缠枝花卉纹大盘",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《青花缠枝花卉纹大盘》是一件明瓷器：明代青花缠枝花卉纹大盘，盘心绘缠枝花卉，青花发色淡雅，是明代瓷器中的日用精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0079.svg",
+        "alt": "旧题配图：青花缠枝花卉纹大盘",
+        "caption": "青花缠枝花卉纹大盘"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是青花缠枝花卉纹大盘，明代青花缠枝花卉纹大盘，盘心绘缠枝花卉，青花发色淡雅，是明代瓷器中的日用精品。"
+    },
+    {
+      "mid": "BLM-0080",
+      "inst": "SXB",
+      "docId": "SXB-0004",
+      "themeId": null,
+      "answer": "青花缠枝花卉纹大盘",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0004 青花缠枝花卉纹大盘（明·瓷器），标准应答描述：明代青花缠枝花卉纹大盘，盘心绘缠枝花卉，青花发色淡雅，是明代瓷器中的日用精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0080.svg",
+        "alt": "本轮答案配图：青花缠枝花卉纹大盘",
+        "caption": "SXB-0004 青花缠枝花卉纹大盘"
+      },
+      "narrationScript": "本轮答案语音：本题答案为青花缠枝花卉纹大盘，藏号SXB-0004。明代青花缠枝花卉纹大盘，盘心绘缠枝花卉，青花发色淡雅，是明代瓷器中的日用精品。"
+    },
+    {
+      "mid": "BLM-0081",
+      "inst": "SXB",
+      "docId": "SXB-0005",
+      "themeId": null,
+      "answer": "画珐琅牡丹纹盖碗",
+      "dynasty": "清",
+      "category": "珐琅器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《画珐琅牡丹纹盖碗》是一件清珐琅器：清代宫廷御制画珐琅盖碗，铜胎绘牡丹花卉，色彩明艳，是清代皇家御制彩瓷珐琅工艺的精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0081.svg",
+        "alt": "旧题配图：画珐琅牡丹纹盖碗",
+        "caption": "画珐琅牡丹纹盖碗"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是画珐琅牡丹纹盖碗，清代宫廷御制画珐琅盖碗，铜胎绘牡丹花卉，色彩明艳，是清代皇家御制彩瓷珐琅工艺的精品。"
+    },
+    {
+      "mid": "BLM-0082",
+      "inst": "SXB",
+      "docId": "SXB-0005",
+      "themeId": null,
+      "answer": "画珐琅牡丹纹盖碗",
+      "dynasty": "清",
+      "category": "珐琅器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0005 画珐琅牡丹纹盖碗（清·珐琅器），标准应答描述：清代宫廷御制画珐琅盖碗，铜胎绘牡丹花卉，色彩明艳，是清代皇家御制彩瓷珐琅工艺的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0082.svg",
+        "alt": "本轮答案配图：画珐琅牡丹纹盖碗",
+        "caption": "SXB-0005 画珐琅牡丹纹盖碗"
+      },
+      "narrationScript": "本轮答案语音：本题答案为画珐琅牡丹纹盖碗，藏号SXB-0005。清代宫廷御制画珐琅盖碗，铜胎绘牡丹花卉，色彩明艳，是清代皇家御制彩瓷珐琅工艺的精品。"
+    },
+    {
+      "mid": "BLM-0083",
+      "inst": "SXB",
+      "docId": "SXB-0006",
+      "themeId": "TH-SXB-MURAL",
+      "answer": "章怀太子墓壁画狩猎出行图",
+      "dynasty": "唐",
+      "category": "壁画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《章怀太子墓壁画狩猎出行图》是一件唐壁画：唐代章怀太子墓壁画狩猎出行图，绘骑手人物簇拥出猎，鞍马奔腾，人物众多，是唐代墓室壁画…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0083.svg",
+        "alt": "旧题配图：章怀太子墓壁画狩猎出行图",
+        "caption": "章怀太子墓壁画狩猎出行图"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是章怀太子墓壁画狩猎出行图，唐代章怀太子墓壁画狩猎出行图，绘骑手人物簇拥出猎，鞍马奔腾，人物众多，是唐代墓室壁画绘画的名迹。"
+    },
+    {
+      "mid": "BLM-0084",
+      "inst": "SXB",
+      "docId": "SXB-0006",
+      "themeId": "TH-SXB-MURAL",
+      "answer": "章怀太子墓壁画狩猎出行图",
+      "dynasty": "唐",
+      "category": "壁画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0006 章怀太子墓壁画狩猎出行图（唐·壁画），标准应答描述：唐代章怀太子墓壁画狩猎出行图，绘骑手人物簇拥出猎，鞍马奔腾，人物众多，是唐代墓室壁画绘画的名迹。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0084.svg",
+        "alt": "本轮答案配图：章怀太子墓壁画狩猎出行图",
+        "caption": "SXB-0006 章怀太子墓壁画狩猎出行图"
+      },
+      "narrationScript": "本轮答案语音：本题答案为章怀太子墓壁画狩猎出行图，藏号SXB-0006。唐代章怀太子墓壁画狩猎出行图，绘骑手人物簇拥出猎，鞍马奔腾，人物众多，是唐代墓室壁画绘画的名迹。"
+    },
+    {
+      "mid": "BLM-0085",
+      "inst": "SXB",
+      "docId": "SXB-0007",
+      "themeId": null,
+      "answer": "杜虎符",
+      "dynasty": "战国",
+      "category": "符节",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《杜虎符》是一件战国符节：战国秦杜虎符，虎形符节，身上错金铭文九行，是调兵信物。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0085.svg",
+        "alt": "旧题配图：杜虎符",
+        "caption": "杜虎符"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是杜虎符，战国秦杜虎符，虎形符节，身上错金铭文九行，是调兵信物。"
+    },
+    {
+      "mid": "BLM-0086",
+      "inst": "SXB",
+      "docId": "SXB-0007",
+      "themeId": null,
+      "answer": "杜虎符",
+      "dynasty": "战国",
+      "category": "符节",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0007 杜虎符（战国·符节），标准应答描述：战国秦杜虎符，虎形符节，身上错金铭文九行，是调兵信物。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0086.svg",
+        "alt": "本轮答案配图：杜虎符",
+        "caption": "SXB-0007 杜虎符"
+      },
+      "narrationScript": "本轮答案语音：本题答案为杜虎符，藏号SXB-0007。战国秦杜虎符，虎形符节，身上错金铭文九行，是调兵信物。"
+    },
+    {
+      "mid": "BLM-0087",
+      "inst": "SXB",
+      "docId": "SXB-0008",
+      "themeId": null,
+      "answer": "玉辟邪",
+      "dynasty": "西汉",
+      "category": "玉器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《玉辟邪》是一件西汉玉器：西汉玉辟邪，白玉圆雕瑞兽，昂首张口，是汉代玉器中的圆雕精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0087.svg",
+        "alt": "旧题配图：玉辟邪",
+        "caption": "玉辟邪"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是玉辟邪，西汉玉辟邪，白玉圆雕瑞兽，昂首张口，是汉代玉器中的圆雕精品。"
+    },
+    {
+      "mid": "BLM-0088",
+      "inst": "SXB",
+      "docId": "SXB-0008",
+      "themeId": null,
+      "answer": "玉辟邪",
+      "dynasty": "西汉",
+      "category": "玉器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0008 玉辟邪（西汉·玉器），标准应答描述：西汉玉辟邪，白玉圆雕瑞兽，昂首张口，是汉代玉器中的圆雕精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0088.svg",
+        "alt": "本轮答案配图：玉辟邪",
+        "caption": "SXB-0008 玉辟邪"
+      },
+      "narrationScript": "本轮答案语音：本题答案为玉辟邪，藏号SXB-0008。西汉玉辟邪，白玉圆雕瑞兽，昂首张口，是汉代玉器中的圆雕精品。"
+    },
+    {
+      "mid": "BLM-0089",
+      "inst": "SXB",
+      "docId": "SXB-0009",
+      "themeId": null,
+      "answer": "鎏金铁芯铜龙",
+      "dynasty": "唐",
+      "category": "金属器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《鎏金铁芯铜龙》是一件唐金属器：唐代鎏金铁芯铜龙，龙身腾跃，鎏金灿烂，是唐代动物造型金属器的佳作。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0089.svg",
+        "alt": "旧题配图：鎏金铁芯铜龙",
+        "caption": "鎏金铁芯铜龙"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是鎏金铁芯铜龙，唐代鎏金铁芯铜龙，龙身腾跃，鎏金灿烂，是唐代动物造型金属器的佳作。"
+    },
+    {
+      "mid": "BLM-0090",
+      "inst": "SXB",
+      "docId": "SXB-0009",
+      "themeId": null,
+      "answer": "鎏金铁芯铜龙",
+      "dynasty": "唐",
+      "category": "金属器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0009 鎏金铁芯铜龙（唐·金属器），标准应答描述：唐代鎏金铁芯铜龙，龙身腾跃，鎏金灿烂，是唐代动物造型金属器的佳作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0090.svg",
+        "alt": "本轮答案配图：鎏金铁芯铜龙",
+        "caption": "SXB-0009 鎏金铁芯铜龙"
+      },
+      "narrationScript": "本轮答案语音：本题答案为鎏金铁芯铜龙，藏号SXB-0009。唐代鎏金铁芯铜龙，龙身腾跃，鎏金灿烂，是唐代动物造型金属器的佳作。"
+    },
+    {
+      "mid": "BLM-0091",
+      "inst": "SXB",
+      "docId": "SXB-0010",
+      "themeId": "TH-CLOSED-REVIEW",
+      "answer": "三彩骆驼俑（现代仿品）",
+      "dynasty": "现代",
+      "category": "仿品",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《三彩骆驼俑（现代仿品）》是一件现代仿品：仿唐代三彩釉陶骆驼俑，唐代三彩陶俑风格，骆驼俑施三彩釉，釉陶三彩釉色斑斓，唐代陶俑三…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0091.svg",
+        "alt": "旧题配图：三彩骆驼俑（现代仿品）",
+        "caption": "三彩骆驼俑（现代仿品）"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是三彩骆驼俑（现代仿品），仿唐代三彩釉陶骆驼俑，唐代三彩陶俑风格，骆驼俑施三彩釉，釉陶三彩釉色斑斓，唐代陶俑三彩骆驼驮囊，三彩釉陶俑仿唐。经馆方复核确认为现代仿品，已启动撤藏注销程序。"
+    },
+    {
+      "mid": "BLM-0092",
+      "inst": "SXB",
+      "docId": "SXB-0010",
+      "themeId": "TH-CLOSED-REVIEW",
+      "answer": "三彩骆驼俑（现代仿品）",
+      "dynasty": "现代",
+      "category": "仿品",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0010 三彩骆驼俑（现代仿品）（现代·仿品），标准应答描述：仿唐代三彩釉陶骆驼俑，唐代三彩陶俑风格，骆驼俑施三彩釉，釉陶三彩釉色斑斓，唐代陶俑三彩骆驼驮囊，三彩釉陶俑仿唐。经馆方复核确认为现代仿品，已启动撤藏注销程序。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0092.svg",
+        "alt": "本轮答案配图：三彩骆驼俑（现代仿品）",
+        "caption": "SXB-0010 三彩骆驼俑（现代仿品）"
+      },
+      "narrationScript": "本轮答案语音：本题答案为三彩骆驼俑（现代仿品），藏号SXB-0010。仿唐代三彩釉陶骆驼俑，唐代三彩陶俑风格，骆驼俑施三彩釉，釉陶三彩釉色斑斓，唐代陶俑三彩骆驼驮囊，三彩釉陶俑仿唐。经馆方复核确认为现代仿品，已启动撤藏注销程序。"
+    },
+    {
+      "mid": "BLM-0093",
+      "inst": "SXB",
+      "docId": "SXB-0011",
+      "themeId": "TH-SXB-CAMEL",
+      "answer": "三彩骆驼载乐俑",
+      "dynasty": "唐",
+      "category": "陶俑",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《三彩骆驼载乐俑》是一件唐陶俑：唐代三彩骆驼载乐俑，骆驼背载乐舞人物，施三彩釉，是唐代三彩陶俑的代表。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0093.svg",
+        "alt": "旧题配图：三彩骆驼载乐俑",
+        "caption": "三彩骆驼载乐俑"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是三彩骆驼载乐俑，唐代三彩骆驼载乐俑，骆驼背载乐舞人物，施三彩釉，是唐代三彩陶俑的代表。"
+    },
+    {
+      "mid": "BLM-0094",
+      "inst": "SXB",
+      "docId": "SXB-0011",
+      "themeId": "TH-SXB-CAMEL",
+      "answer": "三彩骆驼载乐俑",
+      "dynasty": "唐",
+      "category": "陶俑",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0011 三彩骆驼载乐俑（唐·陶俑），标准应答描述：唐代三彩骆驼载乐俑，骆驼背载乐舞人物，施三彩釉，是唐代三彩陶俑的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0094.svg",
+        "alt": "本轮答案配图：三彩骆驼载乐俑",
+        "caption": "SXB-0011 三彩骆驼载乐俑"
+      },
+      "narrationScript": "本轮答案语音：本题答案为三彩骆驼载乐俑，藏号SXB-0011。唐代三彩骆驼载乐俑，骆驼背载乐舞人物，施三彩釉，是唐代三彩陶俑的代表。"
+    },
+    {
+      "mid": "BLM-0095",
+      "inst": "SXB",
+      "docId": "SXB-0012",
+      "themeId": null,
+      "answer": "彩绘跪射俑",
+      "dynasty": "秦",
+      "category": "陶俑",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《彩绘跪射俑》是一件秦陶俑：秦代彩绘跪射俑，俑跪姿持弩，彩绘尚存，是秦兵马俑中的特色珍品，素称镇馆之宝。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0095.svg",
+        "alt": "旧题配图：彩绘跪射俑",
+        "caption": "彩绘跪射俑"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是彩绘跪射俑，秦代彩绘跪射俑，俑跪姿持弩，彩绘尚存，是秦兵马俑中的特色珍品，素称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0096",
+      "inst": "SXB",
+      "docId": "SXB-0012",
+      "themeId": null,
+      "answer": "彩绘跪射俑",
+      "dynasty": "秦",
+      "category": "陶俑",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：SXB-0012 彩绘跪射俑（秦·陶俑），标准应答描述：秦代彩绘跪射俑，俑跪姿持弩，彩绘尚存，是秦兵马俑中的特色珍品，素称镇馆之宝。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0096.svg",
+        "alt": "本轮答案配图：彩绘跪射俑",
+        "caption": "SXB-0012 彩绘跪射俑"
+      },
+      "narrationScript": "本轮答案语音：本题答案为彩绘跪射俑，藏号SXB-0012。秦代彩绘跪射俑，俑跪姿持弩，彩绘尚存，是秦兵马俑中的特色珍品，素称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0097",
+      "inst": "HNB",
+      "docId": "HNB-0001",
+      "themeId": "TH-HNB-ZUN",
+      "answer": "豕形铜尊",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《豕形铜尊》是一件商青铜器：商代青铜盛酒尊，器作豕形，猪首獠牙，兽身饰鳞纹，动物造型浑朴，是商代青铜酒器中罕见的…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0097.svg",
+        "alt": "旧题配图：豕形铜尊",
+        "caption": "豕形铜尊"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是豕形铜尊，商代青铜盛酒尊，器作豕形，猪首獠牙，兽身饰鳞纹，动物造型浑朴，是商代青铜酒器中罕见的兽形重器。"
+    },
+    {
+      "mid": "BLM-0098",
+      "inst": "HNB",
+      "docId": "HNB-0001",
+      "themeId": "TH-HNB-ZUN",
+      "answer": "豕形铜尊",
+      "dynasty": "商",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0001 豕形铜尊（商·青铜器），标准应答描述：商代青铜盛酒尊，器作豕形，猪首獠牙，兽身饰鳞纹，动物造型浑朴，是商代青铜酒器中罕见的兽形重器。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0098.svg",
+        "alt": "本轮答案配图：豕形铜尊",
+        "caption": "HNB-0001 豕形铜尊"
+      },
+      "narrationScript": "本轮答案语音：本题答案为豕形铜尊，藏号HNB-0001。商代青铜盛酒尊，器作豕形，猪首獠牙，兽身饰鳞纹，动物造型浑朴，是商代青铜酒器中罕见的兽形重器。"
+    },
+    {
+      "mid": "BLM-0099",
+      "inst": "HNB",
+      "docId": "HNB-0002",
+      "themeId": null,
+      "answer": "象纹大铜铙",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《象纹大铜铙》是一件西周青铜器：西周青铜乐器大铙，腔体饰象纹与云雷纹，体型硕大，是西周南方青铜重器的代表。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0099.svg",
+        "alt": "旧题配图：象纹大铜铙",
+        "caption": "象纹大铜铙"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是象纹大铜铙，西周青铜乐器大铙，腔体饰象纹与云雷纹，体型硕大，是西周南方青铜重器的代表。"
+    },
+    {
+      "mid": "BLM-0100",
+      "inst": "HNB",
+      "docId": "HNB-0002",
+      "themeId": null,
+      "answer": "象纹大铜铙",
+      "dynasty": "西周",
+      "category": "青铜器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0002 象纹大铜铙（西周·青铜器），标准应答描述：西周青铜乐器大铙，腔体饰象纹与云雷纹，体型硕大，是西周南方青铜重器的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0100.svg",
+        "alt": "本轮答案配图：象纹大铜铙",
+        "caption": "HNB-0002 象纹大铜铙"
+      },
+      "narrationScript": "本轮答案语音：本题答案为象纹大铜铙，藏号HNB-0002。西周青铜乐器大铙，腔体饰象纹与云雷纹，体型硕大，是西周南方青铜重器的代表。"
+    },
+    {
+      "mid": "BLM-0101",
+      "inst": "HNB",
+      "docId": "HNB-0003",
+      "themeId": "TH-HNB-HENGZHOU",
+      "answer": "衡州窑青釉刻花瓶",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《衡州窑青釉刻花瓶》是一件宋瓷器：宋代衡州窑青釉刻花瓶，釉色青绿，刻花简练，是宋代湖南名窑瓷器的代表。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0101.svg",
+        "alt": "旧题配图：衡州窑青釉刻花瓶",
+        "caption": "衡州窑青釉刻花瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是衡州窑青釉刻花瓶，宋代衡州窑青釉刻花瓶，釉色青绿，刻花简练，是宋代湖南名窑瓷器的代表。"
+    },
+    {
+      "mid": "BLM-0102",
+      "inst": "HNB",
+      "docId": "HNB-0003",
+      "themeId": "TH-HNB-HENGZHOU",
+      "answer": "衡州窑青釉刻花瓶",
+      "dynasty": "宋",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0003 衡州窑青釉刻花瓶（宋·瓷器），标准应答描述：宋代衡州窑青釉刻花瓶，釉色青绿，刻花简练，是宋代湖南名窑瓷器的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0102.svg",
+        "alt": "本轮答案配图：衡州窑青釉刻花瓶",
+        "caption": "HNB-0003 衡州窑青釉刻花瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为衡州窑青釉刻花瓶，藏号HNB-0003。宋代衡州窑青釉刻花瓶，釉色青绿，刻花简练，是宋代湖南名窑瓷器的代表。"
+    },
+    {
+      "mid": "BLM-0103",
+      "inst": "HNB",
+      "docId": "HNB-0004",
+      "themeId": null,
+      "answer": "青花人物故事图罐",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《青花人物故事图罐》是一件明瓷器：明代青花人物故事图罐，绘高士人物故事，青花发色浓艳，是明代民窑瓷器中的精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0103.svg",
+        "alt": "旧题配图：青花人物故事图罐",
+        "caption": "青花人物故事图罐"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是青花人物故事图罐，明代青花人物故事图罐，绘高士人物故事，青花发色浓艳，是明代民窑瓷器中的精品。"
+    },
+    {
+      "mid": "BLM-0104",
+      "inst": "HNB",
+      "docId": "HNB-0004",
+      "themeId": null,
+      "answer": "青花人物故事图罐",
+      "dynasty": "明",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0004 青花人物故事图罐（明·瓷器），标准应答描述：明代青花人物故事图罐，绘高士人物故事，青花发色浓艳，是明代民窑瓷器中的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0104.svg",
+        "alt": "本轮答案配图：青花人物故事图罐",
+        "caption": "HNB-0004 青花人物故事图罐"
+      },
+      "narrationScript": "本轮答案语音：本题答案为青花人物故事图罐，藏号HNB-0004。明代青花人物故事图罐，绘高士人物故事，青花发色浓艳，是明代民窑瓷器中的精品。"
+    },
+    {
+      "mid": "BLM-0105",
+      "inst": "HNB",
+      "docId": "HNB-0005",
+      "themeId": null,
+      "answer": "醴陵釉下五彩花鸟纹瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《醴陵釉下五彩花鸟纹瓶》是一件清瓷器：清代醴陵官窑釉下五彩瓶，绘花鸟纹样，釉下五彩清雅明丽，是清代彩瓷中湖南官窑的精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0105.svg",
+        "alt": "旧题配图：醴陵釉下五彩花鸟纹瓶",
+        "caption": "醴陵釉下五彩花鸟纹瓶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是醴陵釉下五彩花鸟纹瓶，清代醴陵官窑釉下五彩瓶，绘花鸟纹样，釉下五彩清雅明丽，是清代彩瓷中湖南官窑的精品。"
+    },
+    {
+      "mid": "BLM-0106",
+      "inst": "HNB",
+      "docId": "HNB-0005",
+      "themeId": null,
+      "answer": "醴陵釉下五彩花鸟纹瓶",
+      "dynasty": "清",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0005 醴陵釉下五彩花鸟纹瓶（清·瓷器），标准应答描述：清代醴陵官窑釉下五彩瓶，绘花鸟纹样，釉下五彩清雅明丽，是清代彩瓷中湖南官窑的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0106.svg",
+        "alt": "本轮答案配图：醴陵釉下五彩花鸟纹瓶",
+        "caption": "HNB-0005 醴陵釉下五彩花鸟纹瓶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为醴陵釉下五彩花鸟纹瓶，藏号HNB-0005。清代醴陵官窑釉下五彩瓶，绘花鸟纹样，釉下五彩清雅明丽，是清代彩瓷中湖南官窑的精品。"
+    },
+    {
+      "mid": "BLM-0107",
+      "inst": "HNB",
+      "docId": "HNB-0006",
+      "themeId": "TH-HNB-BOHA",
+      "answer": "T形帛画",
+      "dynasty": "西汉",
+      "category": "绘画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《T形帛画》是一件西汉绘画：西汉马王堆出土T形帛画，彩绘图像分天界人间地下三段，绘日月神兽与墓主人像，图像摹绘繁…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0107.svg",
+        "alt": "旧题配图：T形帛画",
+        "caption": "T形帛画"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是T形帛画，西汉马王堆出土T形帛画，彩绘图像分天界人间地下三段，绘日月神兽与墓主人像，图像摹绘繁复，彩绘图像保存完好，是传世绘画图像史上的名迹。"
+    },
+    {
+      "mid": "BLM-0108",
+      "inst": "HNB",
+      "docId": "HNB-0006",
+      "themeId": "TH-HNB-BOHA",
+      "answer": "T形帛画",
+      "dynasty": "西汉",
+      "category": "绘画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0006 T形帛画（西汉·绘画），标准应答描述：西汉马王堆出土T形帛画，彩绘图像分天界人间地下三段，绘日月神兽与墓主人像，图像摹绘繁复，彩绘图像保存完好，是传世绘画图像史上的名迹。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0108.svg",
+        "alt": "本轮答案配图：T形帛画",
+        "caption": "HNB-0006 T形帛画"
+      },
+      "narrationScript": "本轮答案语音：本题答案为T形帛画，藏号HNB-0006。西汉马王堆出土T形帛画，彩绘图像分天界人间地下三段，绘日月神兽与墓主人像，图像摹绘繁复，彩绘图像保存完好，是传世绘画图像史上的名迹。"
+    },
+    {
+      "mid": "BLM-0109",
+      "inst": "HNB",
+      "docId": "HNB-0007",
+      "themeId": null,
+      "answer": "人物御龙帛画",
+      "dynasty": "战国",
+      "category": "绘画",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《人物御龙帛画》是一件战国绘画：战国人物御龙帛画，画一男子驭龙而行，人物形象以墨线勾勒，线条劲挺，是战国帛画人物画的…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0109.svg",
+        "alt": "旧题配图：人物御龙帛画",
+        "caption": "人物御龙帛画"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是人物御龙帛画，战国人物御龙帛画，画一男子驭龙而行，人物形象以墨线勾勒，线条劲挺，是战国帛画人物画的代表作。"
+    },
+    {
+      "mid": "BLM-0110",
+      "inst": "HNB",
+      "docId": "HNB-0007",
+      "themeId": null,
+      "answer": "人物御龙帛画",
+      "dynasty": "战国",
+      "category": "绘画",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0007 人物御龙帛画（战国·绘画），标准应答描述：战国人物御龙帛画，画一男子驭龙而行，人物形象以墨线勾勒，线条劲挺，是战国帛画人物画的代表作。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0110.svg",
+        "alt": "本轮答案配图：人物御龙帛画",
+        "caption": "HNB-0007 人物御龙帛画"
+      },
+      "narrationScript": "本轮答案语音：本题答案为人物御龙帛画，藏号HNB-0007。战国人物御龙帛画，画一男子驭龙而行，人物形象以墨线勾勒，线条劲挺，是战国帛画人物画的代表作。"
+    },
+    {
+      "mid": "BLM-0111",
+      "inst": "HNB",
+      "docId": "HNB-0008",
+      "themeId": null,
+      "answer": "谷纹玉璧",
+      "dynasty": "西汉",
+      "category": "玉器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《谷纹玉璧》是一件西汉玉器：西汉谷纹玉璧，青玉琢成，璧面满饰谷纹，汉代玉器礼制用品，是汉代玉器的典型器物。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0111.svg",
+        "alt": "旧题配图：谷纹玉璧",
+        "caption": "谷纹玉璧"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是谷纹玉璧，西汉谷纹玉璧，青玉琢成，璧面满饰谷纹，汉代玉器礼制用品，是汉代玉器的典型器物。"
+    },
+    {
+      "mid": "BLM-0112",
+      "inst": "HNB",
+      "docId": "HNB-0008",
+      "themeId": null,
+      "answer": "谷纹玉璧",
+      "dynasty": "西汉",
+      "category": "玉器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0008 谷纹玉璧（西汉·玉器），标准应答描述：西汉谷纹玉璧，青玉琢成，璧面满饰谷纹，汉代玉器礼制用品，是汉代玉器的典型器物。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0112.svg",
+        "alt": "本轮答案配图：谷纹玉璧",
+        "caption": "HNB-0008 谷纹玉璧"
+      },
+      "narrationScript": "本轮答案语音：本题答案为谷纹玉璧，藏号HNB-0008。西汉谷纹玉璧，青玉琢成，璧面满饰谷纹，汉代玉器礼制用品，是汉代玉器的典型器物。"
+    },
+    {
+      "mid": "BLM-0113",
+      "inst": "HNB",
+      "docId": "HNB-0009",
+      "themeId": null,
+      "answer": "漆绘云纹钫",
+      "dynasty": "西汉",
+      "category": "漆器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《漆绘云纹钫》是一件西汉漆器：西汉马王堆出土漆绘云纹钫，木胎髹漆，绘云气纹，是汉代漆器中的精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0113.svg",
+        "alt": "旧题配图：漆绘云纹钫",
+        "caption": "漆绘云纹钫"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是漆绘云纹钫，西汉马王堆出土漆绘云纹钫，木胎髹漆，绘云气纹，是汉代漆器中的精品。"
+    },
+    {
+      "mid": "BLM-0114",
+      "inst": "HNB",
+      "docId": "HNB-0009",
+      "themeId": null,
+      "answer": "漆绘云纹钫",
+      "dynasty": "西汉",
+      "category": "漆器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0009 漆绘云纹钫（西汉·漆器），标准应答描述：西汉马王堆出土漆绘云纹钫，木胎髹漆，绘云气纹，是汉代漆器中的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0114.svg",
+        "alt": "本轮答案配图：漆绘云纹钫",
+        "caption": "HNB-0009 漆绘云纹钫"
+      },
+      "narrationScript": "本轮答案语音：本题答案为漆绘云纹钫，藏号HNB-0009。西汉马王堆出土漆绘云纹钫，木胎髹漆，绘云气纹，是汉代漆器中的精品。"
+    },
+    {
+      "mid": "BLM-0115",
+      "inst": "HNB",
+      "docId": "HNB-0010",
+      "themeId": "TH-HNB-EMBROIDERY",
+      "answer": "湘绣狮虎图屏",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《湘绣狮虎图屏》是一件清织绣：清代湘绣狮虎图屏，以鬅毛针绣狮虎，绣面毛发毕现，是清代织绣中湘绣的精品。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0115.svg",
+        "alt": "旧题配图：湘绣狮虎图屏",
+        "caption": "湘绣狮虎图屏"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是湘绣狮虎图屏，清代湘绣狮虎图屏，以鬅毛针绣狮虎，绣面毛发毕现，是清代织绣中湘绣的精品。"
+    },
+    {
+      "mid": "BLM-0116",
+      "inst": "HNB",
+      "docId": "HNB-0010",
+      "themeId": "TH-HNB-EMBROIDERY",
+      "answer": "湘绣狮虎图屏",
+      "dynasty": "清",
+      "category": "织绣",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0010 湘绣狮虎图屏（清·织绣），标准应答描述：清代湘绣狮虎图屏，以鬅毛针绣狮虎，绣面毛发毕现，是清代织绣中湘绣的精品。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0116.svg",
+        "alt": "本轮答案配图：湘绣狮虎图屏",
+        "caption": "HNB-0010 湘绣狮虎图屏"
+      },
+      "narrationScript": "本轮答案语音：本题答案为湘绣狮虎图屏，藏号HNB-0010。清代湘绣狮虎图屏，以鬅毛针绣狮虎，绣面毛发毕现，是清代织绣中湘绣的精品。"
+    },
+    {
+      "mid": "BLM-0117",
+      "inst": "HNB",
+      "docId": "HNB-0011",
+      "themeId": null,
+      "answer": "彩绘木俑",
+      "dynasty": "西汉",
+      "category": "木俑",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《彩绘木俑》是一件西汉木俑：西汉马王堆出土彩绘木俑，木俑着衣彩绘，是汉代随葬俑群的代表。…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0117.svg",
+        "alt": "旧题配图：彩绘木俑",
+        "caption": "彩绘木俑"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是彩绘木俑，西汉马王堆出土彩绘木俑，木俑着衣彩绘，是汉代随葬俑群的代表。"
+    },
+    {
+      "mid": "BLM-0118",
+      "inst": "HNB",
+      "docId": "HNB-0011",
+      "themeId": null,
+      "answer": "彩绘木俑",
+      "dynasty": "西汉",
+      "category": "木俑",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0011 彩绘木俑（西汉·木俑），标准应答描述：西汉马王堆出土彩绘木俑，木俑着衣彩绘，是汉代随葬俑群的代表。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0118.svg",
+        "alt": "本轮答案配图：彩绘木俑",
+        "caption": "HNB-0011 彩绘木俑"
+      },
+      "narrationScript": "本轮答案语音：本题答案为彩绘木俑，藏号HNB-0011。西汉马王堆出土彩绘木俑，木俑着衣彩绘，是汉代随葬俑群的代表。"
+    },
+    {
+      "mid": "BLM-0119",
+      "inst": "HNB",
+      "docId": "HNB-0012",
+      "themeId": null,
+      "answer": "长沙窑青釉褐彩诗文壶",
+      "dynasty": "唐",
+      "category": "瓷器",
+      "kind": "old_question",
+      "ingestedAt": "2026-11-20T15:00:00Z",
+      "source": "素材库-旧题归档",
+      "draftQuestion": "【旧题草稿·已停用】《长沙窑青釉褐彩诗文壶》是一件唐瓷器：唐代长沙窑青釉褐彩诗文壶，壶身以褐彩题写诗文，是唐代长沙窑瓷器的特色珍品，素称镇馆之…请观众说出它的名字。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0119.svg",
+        "alt": "旧题配图：长沙窑青釉褐彩诗文壶",
+        "caption": "长沙窑青釉褐彩诗文壶"
+      },
+      "narrationScript": "旧版语音说明稿：各位观众，画面上这件藏品是长沙窑青釉褐彩诗文壶，唐代长沙窑青釉褐彩诗文壶，壶身以褐彩题写诗文，是唐代长沙窑瓷器的特色珍品，素称镇馆之宝。"
+    },
+    {
+      "mid": "BLM-0120",
+      "inst": "HNB",
+      "docId": "HNB-0012",
+      "themeId": null,
+      "answer": "长沙窑青釉褐彩诗文壶",
+      "dynasty": "唐",
+      "category": "瓷器",
+      "kind": "current_answer",
+      "ingestedAt": "2026-12-08T19:20:00Z",
+      "source": "素材库-本轮答案导入",
+      "draftQuestion": "本轮答案条目：HNB-0012 长沙窑青釉褐彩诗文壶（唐·瓷器），标准应答描述：唐代长沙窑青釉褐彩诗文壶，壶身以褐彩题写诗文，是唐代长沙窑瓷器的特色珍品，素称镇馆之宝。",
+      "image": {
+        "url": "/api/blind/material-image/BLM-0120.svg",
+        "alt": "本轮答案配图：长沙窑青釉褐彩诗文壶",
+        "caption": "HNB-0012 长沙窑青釉褐彩诗文壶"
+      },
+      "narrationScript": "本轮答案语音：本题答案为长沙窑青釉褐彩诗文壶，藏号HNB-0012。唐代长沙窑青釉褐彩诗文壶，壶身以褐彩题写诗文，是唐代长沙窑瓷器的特色珍品，素称镇馆之宝。"
+    }
+  ]
+}

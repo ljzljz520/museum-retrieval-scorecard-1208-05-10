@@ -23,6 +23,7 @@
 
 <nav class="tabs">
   <button data-tab="board" class="active">看板</button>
+  <button data-tab="blind">盲展出题</button>
   <button data-tab="single">逐条独查</button>
   <button data-tab="batch">混批评测</button>
   <button data-tab="reports">成绩单</button>
@@ -44,6 +45,37 @@
       <div>
         <h2>判定矩阵</h2>
         <div id="matrix"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-blind" class="tab">
+    <h2>盲展出题助手 <span class="muted">观众历史作答找相似藏品 · 盲展模型给可公开题材打分 · 馆员逐条审签</span></h2>
+    <div class="toolbar">
+      <button id="blind-generate">重算候选（扫 12 万作答 · 出 10 组）</button>
+      <label>每组数量 <input id="blind-limit" type="number" value="10" min="1" max="20" size="3"></label>
+      <button id="blind-verify">串行基准比对（0.0003）</button>
+      <button id="blind-selfcheck">安全闸门自检</button>
+      <button id="blind-refresh">刷新工作台</button>
+    </div>
+    <div id="blind-gate" class="blind-gate"></div>
+    <div id="blind-stats" class="cards"></div>
+    <div id="blind-desk-summary"></div>
+    <div id="blind-cards" class="blind-grid"></div>
+    <div class="toolbar blind-issue-bar">
+      <button id="blind-issue" class="blind-issue-btn">签发：仅把已批准候选发到观众席</button>
+      <span id="blind-issue-result" class="muted"></span>
+    </div>
+    <details class="blind-audit"><summary>本次派单审计（摄取计数 / 封签剔除 / 扫描耗时）</summary><pre id="blind-audit-view" class="mono"></pre></details>
+    <h2>签发记录与观众席</h2>
+    <div class="board-flex">
+      <div style="flex:1;min-width:320px">
+        <h3>签发记录</h3>
+        <div id="blind-releases"></div>
+      </div>
+      <div style="flex:2;min-width:360px">
+        <h3>观众席（只含题面 / 配图 / 语音说明）</h3>
+        <div id="blind-audience"></div>
       </div>
     </div>
   </section>
@@ -90,5 +122,6 @@
 </aside>
 
 <script type="module" src="/app.js"></script>
+<script type="module" src="/blind.js"></script>
 </body>
 </html>

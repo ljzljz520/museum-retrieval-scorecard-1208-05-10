@@ -1,10 +1,12 @@
 import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { buildIndex, infer, inferBatch } from './model.js';
 import { AnswerStore } from './store.js';
 import { scoreState, reconcileSummary, buildHierarchy } from './score.js';
 import { ReportBook } from './reports.js';
 import { buildMixedBatch, shuffled } from './consistency.js';
+import { BlindAssistant } from './blind/assistant.js';
 
 // 内置场景脚本：模拟各馆服务的提交编排（缺答/空答/暂扣/补交），
 // 候选内容永远来自当次实跑推断，脚本只决定"哪题交、哪题不交"。
@@ -24,11 +26,13 @@ export const SCENARIO = {
 export class App {
   constructor(dataDir) {
     this.dataDir = dataDir;
+    this.blind = new BlindAssistant(join(dataDir, 'blind'));
     this.reset();
   }
 
   reset() {
     const d = this.dataDir;
+    this.blind?.reset(); // 盲展审核台（派单/批准/撤回墓碑/签发）随看板重置
     this.institutions = JSON.parse(readFileSync(`${d}/institutions.json`, 'utf8')).institutions;
     this.exam = JSON.parse(readFileSync(`${d}/questions.json`, 'utf8'));
     this.answerKey = JSON.parse(readFileSync(`${d}/answer_key.json`, 'utf8')).key;

@@ -46,3 +46,55 @@ aside#drawer.hidden { display: none; }
 .bad { color: #943126; font-weight: 700; }
 .mono { font-family: ui-monospace, monospace; font-size: 12px; }
 .verdict { font-size: 18px; font-weight: 700; margin: 10px 0; }
+
+/* ---------- 盲展出题助手 ---------- */
+.blind-gate { margin: 6px 0 12px; }
+.blind-gate .verdict { font-size: 14px; line-height: 1.7; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; }
+.blind-summary-line { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; font-size: 13px; margin-bottom: 12px; }
+.blind-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; align-items: start; }
+.blind-card { background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+.blind-card.status-approved { border-color: var(--hit); box-shadow: 0 0 0 1px var(--hit) inset; }
+.blind-card.status-withdrawn { opacity: .72; border-color: #943126; }
+.blind-card-head { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--line); background: #fafbfc; }
+.blind-rank { font-size: 18px; font-weight: 800; color: #2e86c1; min-width: 34px; }
+.blind-card-title { flex: 1; min-width: 0; }
+.blind-card-title h3 { margin: 0; font-size: 15px; }
+.blind-card-title .muted { margin-top: 2px; }
+.badge.approved { background: var(--hit); }
+.badge.withdrawn { background: #943126; }
+.badge.pending { background: #7f8c8d; }
+.blind-card-body { display: flex; gap: 12px; padding: 12px; }
+.blind-figure { margin: 0; width: 190px; flex: 0 0 190px; }
+.blind-figure img { width: 190px; height: 128px; object-fit: cover; border: 1px solid var(--line); border-radius: 6px; background: #f7f9f9; }
+.blind-figure figcaption { font-size: 11px; margin-top: 3px; text-align: center; }
+.blind-channels { flex: 1; min-width: 0; }
+.blind-stem { font-size: 13px; margin: 0 0 6px; }
+.blind-clues { margin: 0 0 8px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; }
+.blind-audio-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 6px 0; }
+.blind-audio-row audio { height: 32px; max-width: 230px; }
+.blind-speak { background: #138d75; padding: 5px 10px; font-size: 12px; }
+.blind-speak:hover { background: #0e6655; }
+.blind-narration, .blind-review { font-size: 12px; margin-top: 6px; }
+.blind-narration p, .blind-review p { margin: 6px 0 0; line-height: 1.6; }
+.blind-review summary { cursor: pointer; color: #1b4f72; }
+.tag { display: inline-block; background: #eaf2f8; border-radius: 3px; padding: 0 5px; margin: 1px 2px 1px 0; }
+.blind-card-actions { display: flex; gap: 10px; padding: 10px 12px; border-top: 1px solid var(--line); margin-top: auto; }
+.blind-card-actions button { flex: 1; }
+.blind-withdraw-btn { background: #922b21; }
+.blind-withdraw-btn:hover { background: #641e16; }
+.blind-issue-bar { margin: 16px 0 8px; }
+.blind-issue-btn { background: var(--hit); font-size: 14px; padding: 9px 22px; }
+.blind-issue-btn:hover { background: #145a32; }
+.blind-audit { margin: 8px 0 18px; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; }
+.blind-audit summary { cursor: pointer; font-size: 13px; font-weight: 700; }
+.blind-audit pre { max-height: 320px; overflow: auto; font-size: 11px; background: #f7f9f9; padding: 10px; border-radius: 4px; }
+.blind-aud-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.blind-aud-card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-size: 12.5px; }
+.blind-aud-card h4 { margin: 0 0 8px; font-size: 14px; }
+.blind-aud-card img { width: 100%; height: 150px; object-fit: cover; border: 1px solid var(--line); border-radius: 6px; }
+.blind-aud-card ul { padding-left: 18px; line-height: 1.6; margin: 8px 0; }
+@media (max-width: 720px) {
+  .blind-card-body { flex-direction: column; }
+  .blind-figure { width: 100%; flex-basis: auto; }
+  .blind-figure img { width: 100%; height: 200px; }
+}

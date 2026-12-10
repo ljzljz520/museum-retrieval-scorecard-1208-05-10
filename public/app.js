@@ -238,6 +238,7 @@ $('#inst-filter').addEventListener('change', (e) => {
 $('#btn-import').addEventListener('click', async () => {
   const r = await api('/api/exam/import', { method: 'POST', body: '{}' });
   alert(`已导入固定试卷：${r.examId}（${r.questionCount} 题，hash ${r.examHash}）`);
+  window.dispatchEvent(new Event('wuguan:reset'));
   await refreshBoard(); await refreshReports(); await refreshLog();
 });
 $('#btn-eval').addEventListener('click', async () => {
@@ -254,6 +255,7 @@ $('#btn-resubmit').addEventListener('click', async () => {
 });
 $('#btn-reset').addEventListener('click', async () => {
   await api('/api/reset', { method: 'POST', body: '{}' });
+  window.dispatchEvent(new Event('wuguan:reset'));
   await refreshBoard(); await refreshReports(); await refreshLog();
 });
 

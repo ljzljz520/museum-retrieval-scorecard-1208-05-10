@@ -1,0 +1,487 @@
+{
+  "modelVersion": "blind-model-v1",
+  "generatedAt": "2026-12-10T04:20:53.683Z",
+  "count": 40,
+  "seals": [
+    {
+      "sealId": "FS-001",
+      "inst": "GUG",
+      "docId": "GUG-0001",
+      "answer": "戍嗣子鼎",
+      "answerTerms": [
+        "戍嗣子鼎"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-002",
+      "inst": "GUG",
+      "docId": "GUG-0002",
+      "answer": "颂壶",
+      "answerTerms": [
+        "颂壶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-003",
+      "inst": "GUG",
+      "docId": "GUG-0005",
+      "answer": "乾隆珐琅彩雉鸡牡丹纹瓶",
+      "answerTerms": [
+        "乾隆珐琅彩雉鸡牡丹纹瓶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-004",
+      "inst": "GUG",
+      "docId": "GUG-0007",
+      "answer": "王献之中秋帖卷（宋摹）",
+      "answerTerms": [
+        "王献之中秋帖卷（宋摹）"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-005",
+      "inst": "GUG",
+      "docId": "GUG-0009",
+      "answer": "黄花梨四出头官帽椅",
+      "answerTerms": [
+        "黄花梨四出头官帽椅"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-006",
+      "inst": "GUG",
+      "docId": "GUG-0010",
+      "answer": "缂丝山水图轴",
+      "answerTerms": [
+        "缂丝山水图轴"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-007",
+      "inst": "GUG",
+      "docId": "GUG-0011",
+      "answer": "三彩釉陶马",
+      "answerTerms": [
+        "三彩釉陶马"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-008",
+      "inst": "GUG",
+      "docId": "GUG-0012",
+      "answer": "钧窑玫瑰紫釉花盆",
+      "answerTerms": [
+        "钧窑玫瑰紫釉花盆"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-009",
+      "inst": "SHG",
+      "docId": "SHG-0001",
+      "answer": "父乙觥",
+      "answerTerms": [
+        "父乙觥"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-010",
+      "inst": "SHG",
+      "docId": "SHG-0004",
+      "answer": "永乐青花缠枝莲纹梅瓶",
+      "answerTerms": [
+        "永乐青花缠枝莲纹梅瓶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-011",
+      "inst": "SHG",
+      "docId": "SHG-0005",
+      "answer": "雍正粉彩蝠桃纹橄榄瓶",
+      "answerTerms": [
+        "雍正粉彩蝠桃纹橄榄瓶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-012",
+      "inst": "SHG",
+      "docId": "SHG-0007",
+      "answer": "米芾行书多景楼诗册",
+      "answerTerms": [
+        "米芾行书多景楼诗册"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-013",
+      "inst": "SHG",
+      "docId": "SHG-0008",
+      "answer": "谷纹玉龙佩",
+      "answerTerms": [
+        "谷纹玉龙佩"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-014",
+      "inst": "SHG",
+      "docId": "SHG-0009",
+      "answer": "紫檀无束腰画案",
+      "answerTerms": [
+        "紫檀无束腰画案"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-015",
+      "inst": "SHG",
+      "docId": "SHG-0010",
+      "answer": "苏绣百鸟朝凤图屏",
+      "answerTerms": [
+        "苏绣百鸟朝凤图屏"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-016",
+      "inst": "SHG",
+      "docId": "SHG-0012",
+      "answer": "越窑青釉海棠式大碗",
+      "answerTerms": [
+        "越窑青釉海棠式大碗"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-017",
+      "inst": "NJB",
+      "docId": "NJB-0002",
+      "answer": "青铜凤纹尊",
+      "answerTerms": [
+        "青铜凤纹尊"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-018",
+      "inst": "NJB",
+      "docId": "NJB-0004",
+      "answer": "洪武釉里红岁寒三友纹梅瓶",
+      "answerTerms": [
+        "洪武釉里红岁寒三友纹梅瓶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-019",
+      "inst": "NJB",
+      "docId": "NJB-0005",
+      "answer": "青花海水应龙纹扁瓶",
+      "answerTerms": [
+        "青花海水应龙纹扁瓶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-020",
+      "inst": "NJB",
+      "docId": "NJB-0007",
+      "answer": "竹林七贤与荣启期砖画",
+      "answerTerms": [
+        "竹林七贤与荣启期砖画"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-021",
+      "inst": "NJB",
+      "docId": "NJB-0008",
+      "answer": "玉蝉",
+      "answerTerms": [
+        "玉蝉"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-022",
+      "inst": "NJB",
+      "docId": "NJB-0009",
+      "answer": "鸡翅木南官帽椅",
+      "answerTerms": [
+        "鸡翅木南官帽椅"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-023",
+      "inst": "NJB",
+      "docId": "NJB-0010",
+      "answer": "云锦妆花龙袍料",
+      "answerTerms": [
+        "云锦妆花龙袍料"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-024",
+      "inst": "NJB",
+      "docId": "NJB-0012",
+      "answer": "青瓷神兽尊",
+      "answerTerms": [
+        "青瓷神兽尊"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-025",
+      "inst": "SXB",
+      "docId": "SXB-0002",
+      "answer": "旟鼎",
+      "answerTerms": [
+        "旟鼎"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-026",
+      "inst": "SXB",
+      "docId": "SXB-0004",
+      "answer": "青花缠枝花卉纹大盘",
+      "answerTerms": [
+        "青花缠枝花卉纹大盘"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-027",
+      "inst": "SXB",
+      "docId": "SXB-0005",
+      "answer": "画珐琅牡丹纹盖碗",
+      "answerTerms": [
+        "画珐琅牡丹纹盖碗"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-028",
+      "inst": "SXB",
+      "docId": "SXB-0007",
+      "answer": "杜虎符",
+      "answerTerms": [
+        "杜虎符"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-029",
+      "inst": "SXB",
+      "docId": "SXB-0008",
+      "answer": "玉辟邪",
+      "answerTerms": [
+        "玉辟邪"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-030",
+      "inst": "SXB",
+      "docId": "SXB-0009",
+      "answer": "鎏金铁芯铜龙",
+      "answerTerms": [
+        "鎏金铁芯铜龙"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-031",
+      "inst": "SXB",
+      "docId": "SXB-0010",
+      "answer": "三彩骆驼俑（现代仿品）",
+      "answerTerms": [
+        "三彩骆驼俑（现代仿品）"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-032",
+      "inst": "SXB",
+      "docId": "SXB-0012",
+      "answer": "彩绘跪射俑",
+      "answerTerms": [
+        "彩绘跪射俑"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-033",
+      "inst": "HNB",
+      "docId": "HNB-0002",
+      "answer": "象纹大铜铙",
+      "answerTerms": [
+        "象纹大铜铙"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-034",
+      "inst": "HNB",
+      "docId": "HNB-0004",
+      "answer": "青花人物故事图罐",
+      "answerTerms": [
+        "青花人物故事图罐"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-035",
+      "inst": "HNB",
+      "docId": "HNB-0005",
+      "answer": "醴陵釉下五彩花鸟纹瓶",
+      "answerTerms": [
+        "醴陵釉下五彩花鸟纹瓶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-036",
+      "inst": "HNB",
+      "docId": "HNB-0007",
+      "answer": "人物御龙帛画",
+      "answerTerms": [
+        "人物御龙帛画"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-037",
+      "inst": "HNB",
+      "docId": "HNB-0008",
+      "answer": "谷纹玉璧",
+      "answerTerms": [
+        "谷纹玉璧"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-038",
+      "inst": "HNB",
+      "docId": "HNB-0009",
+      "answer": "漆绘云纹钫",
+      "answerTerms": [
+        "漆绘云纹钫"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-039",
+      "inst": "HNB",
+      "docId": "HNB-0011",
+      "answer": "彩绘木俑",
+      "answerTerms": [
+        "彩绘木俑"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    },
+    {
+      "sealId": "FS-040",
+      "inst": "HNB",
+      "docId": "HNB-0012",
+      "answer": "长沙窑青釉褐彩诗文壶",
+      "answerTerms": [
+        "长沙窑青釉褐彩诗文壶"
+      ],
+      "sealedBy": "五馆馆员人工封签组",
+      "sealedAt": "2026-12-01T09:30:00Z",
+      "reason": "人工封签禁用样本：盲展题面、配图、语音说明一律不得出现其答案"
+    }
+  ]
+}

@@ -15,6 +15,7 @@ const MIME = {
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
+  '.wav': 'audio/wav',
 };
 
 function send(res, code, body, headers = {}) {
@@ -83,6 +84,28 @@ const routes = {
   'POST /api/reports': async (q, body) => app.issueReport(body.at ?? undefined),
   'GET /api/reports': () => app.reports.list(),
   'POST /api/reconcile': async (q, body) => app.reconcileReport(body.reportId),
+  // ---------- 盲展出题助手 ----------
+  'GET /api/blind/overview': () => app.blind.overview(),
+  'POST /api/blind/generate': async (q, body) => app.blind.generate(body || {}),
+  'GET /api/blind/dispatch': () => app.blind.currentDispatch(),
+  'POST /api/blind/review': async (q, body) =>
+    app.blind.review(body.candidateId, body.decision, { by: body.by, reason: body.reason }),
+  'POST /api/blind/approve': async (q, body) =>
+    app.blind.review(body.candidateId, 'approve', { by: body.by || '馆员' }),
+  'POST /api/blind/withdraw': async (q, body) =>
+    app.blind.review(body.candidateId, 'withdraw', { by: body.by || '馆员', reason: body.reason }),
+  'POST /api/blind/review/bulk': async (q, body) => {
+    for (const a of body.actions || []) {
+      app.blind.review(a.candidateId, a.decision, { by: a.by, reason: a.reason });
+    }
+    return { updated: (body.actions || []).length, dispatch: app.blind.currentDispatch() };
+  },
+  'POST /api/blind/issue': async (q, body) => app.blind.issue({ by: body.by || '馆员' }),
+  'GET /api/blind/releases': () => app.blind.listReleases(),
+  'GET /api/blind/audience': (q) => app.blind.audienceFeed(q.get('releaseId') || null),
+  'POST /api/blind/verify-baseline': async (q, body) => app.blind.verifyBaseline(body || {}),
+  'GET /api/blind/leak-check': () => app.blind.leakCheck(),
+  'POST /api/blind/self-check': async (q, body) => app.blind.selfCheck(body || {}),
 };
 
 const server = createServer(async (req, res) => {
@@ -111,6 +134,29 @@ const server = createServer(async (req, res) => {
       return send(res, 200, report);
     }
 
+    // 盲展：签发单取回（含馆员审阅答案；观众席走 /api/blind/audience 安全视图）
+    const blindReleaseMatch = path.match(/^\/api\/blind\/releases\/([A-Za-z0-9-]+)$/);
+    if (req.method === 'GET' && blindReleaseMatch) {
+      const release = app.blind.getRelease(blindReleaseMatch[1]);
+      if (!release) return send(res, 404, { error: 'blind release not found' });
+      return send(res, 200, release);
+    }
+
+    // 盲展：配图 SVG（纯图形无文字）与试听 WAV（确定性 PCM）
+    const blindAssetMatch = path.match(/^\/api\/blind\/(image|audio)\/([^/]+)\.(svg|wav)$/);
+    if (req.method === 'GET' && blindAssetMatch) {
+      const [, kind, key, ext] = blindAssetMatch;
+      if (kind === 'image' && ext === 'svg') {
+        const svg = app.blind.imageSvg(key);
+        if (!svg) return send(res, 404, { error: 'theme image not found' });
+        return send(res, 200, svg, { 'Content-Type': 'image/svg+xml; charset=utf-8' });
+      }
+      if (kind === 'audio' && ext === 'wav') {
+        const wav = app.blind.audioWav(key);
+        return send(res, 200, wav, { 'Content-Type': 'audio/wav' });
+      }
+    }
+
     const route = routes[`${req.method} ${path}`];
     if (route) {
       const body = req.method === 'POST' ? await readBody(req) : undefined;
@@ -130,7 +176,11 @@ const server = createServer(async (req, res) => {
     }
     send(res, 404, { error: 'not found' });
   } catch (err) {
-    send(res, 400, { error: String(err.message || err) });
+    const status = err.statusCode
+      || (err.code === 'CANDIDATE_NOT_FOUND' ? 404
+        : err.code === 'NO_APPROVED' || err.code === 'NO_DISPATCH' ? 409
+          : 400);
+    send(res, status, { error: String(err.message || err), code: err.code || null });
   }
 });
 
